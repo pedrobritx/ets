@@ -1,0 +1,34 @@
+{
+  "level": "C1",
+  "theme": "daily",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Quote response: 'You are what you eat — but who decides what's edible?' 2-minute paired response."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a long-form essay (1200 words) on slow food or food philosophy. Map the argument and identify rhetorical strategy."
+    },
+    {
+      "phase": 3,
+      "prompt": "Nominalization and abstract phrasing ('the practice of mindful consumption' vs. 'eating slowly'). When formal noun phrases serve."
+    },
+    {
+      "phase": 4,
+      "prompt": "Style transfer: rewrite 5 conversational claims about food in academic register with nominalization."
+    },
+    {
+      "phase": 5,
+      "prompt": "Position paper aloud: 4-min spoken argument on a food / lifestyle ethics question. Group offers one critical and one structural note."
+    },
+    {
+      "phase": 6,
+      "prompt": "Style audit: peer notes one place where partner's register shifted unintentionally and one place it was deftly modulated."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one On Being interview transcript on food philosophy. Bring one rhetorical or conceptual move next class."
+    }
+  ]
+}

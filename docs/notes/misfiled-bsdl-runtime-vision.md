@@ -1,3 +1,13 @@
+> **This document does not belong to the English Teaching System.**
+>
+> It describes BSDL (Britx Software Design Language) and its Runtime — a declarative
+> language for *software engineering workflows*, unrelated to English teaching. It was
+> filed in the same Notion workspace and rode along in the export.
+>
+> It is kept here for provenance rather than deleted. Its proper home is the BSDL project;
+> see the `bsdl` and `britx-software-framework` skills. Nothing in the ETS specifications
+> depends on it. See [CANON.md](../../CANON.md) decision **D6**.
+
 # Project Source Artifact
 
 ## Toward a Declarative Software Engineering Language and Runtime

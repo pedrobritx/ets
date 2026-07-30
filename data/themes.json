@@ -1,0 +1,32 @@
+[
+  {
+    "id": "identity",
+    "name": "Identity & Belonging",
+    "numeral": "I"
+  },
+  {
+    "id": "daily",
+    "name": "Daily Life & Routines",
+    "numeral": "II"
+  },
+  {
+    "id": "work",
+    "name": "Work & Study",
+    "numeral": "III"
+  },
+  {
+    "id": "travel",
+    "name": "Travel & Place",
+    "numeral": "IV"
+  },
+  {
+    "id": "media",
+    "name": "Media & Story",
+    "numeral": "V"
+  },
+  {
+    "id": "society",
+    "name": "Society & Ideas",
+    "numeral": "VI"
+  }
+]

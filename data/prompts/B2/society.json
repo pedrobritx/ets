@@ -1,0 +1,34 @@
+{
+  "level": "B2",
+  "theme": "society",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Brazil is at a turning point.' 2-minute pair response — what does 'turning point' mean here?"
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a 600-word Vox explainer on a political issue. Map the argument: claim, evidence, counterargument."
+    },
+    {
+      "phase": 3,
+      "prompt": "Argument structure: claim → reason → evidence → acknowledgment of counter → rebuttal. Identify in input."
+    },
+    {
+      "phase": 4,
+      "prompt": "Argument scaffolding: pairs build a full argument on a contested issue using all 5 moves."
+    },
+    {
+      "phase": 5,
+      "prompt": "Structured debate: pairs argue opposing positions on a Brazilian policy question for 10 min."
+    },
+    {
+      "phase": 6,
+      "prompt": "Peer review: partners identify the strongest evidence and the weakest counterargument handled."
+    },
+    {
+      "phase": 7,
+      "prompt": "Listen to one Planet Money or Hidden Brain episode (~25 min). Map the argument structure."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "level": "C2",
+  "theme": "society",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Politics is downstream of culture.' 2 min — defend, refute, complicate."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read an LRB or Foreign Affairs essay. Map argument and identify stylistic + rhetorical signatures."
+    },
+    {
+      "phase": 3,
+      "prompt": "Subordinated argument: long periodic sentences carrying complex hedged claims. When syntax does the argumentative work."
+    },
+    {
+      "phase": 4,
+      "prompt": "Sentence-level argument: take a complex hedged claim and render it as a single 50-word period."
+    },
+    {
+      "phase": 5,
+      "prompt": "Plenary contribution: 8-min spoken essay on a contested societal question. Group critical response."
+    },
+    {
+      "phase": 6,
+      "prompt": "Stylistic peer review: partner identifies the most subtle rhetorical move in Phase 5."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one full LRB essay or Tim Ferriss long-form interview. Identify the writer's signature move."
+    }
+  ]
+}

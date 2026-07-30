@@ -1,0 +1,21 @@
+{
+  "name": "ets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "English Teaching System — the EFLL pedagogical framework, the EwP flagship programme, and the platform specifications that will be built on them.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "check-links": "node tools/check-links.mjs",
+    "check": "npm run validate && npm run check-links",
+    "extract": "node tools/extract-data.mjs && node tools/extract-programme.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

@@ -1,3 +1,12 @@
+> **Longer-horizon target, not a build queue.** Phases 0–13 describe a system far larger than
+> what exists, and they are not sequenced against current capacity. Several phases are already
+> partly satisfied: Phase 0's scope is settled, Phase 3's pedagogical patterns are canon, and
+> Phases 12–13 are what `schemas/` and `tools/validate.mjs` began.
+>
+> Read this for the shape of the destination. For what to build next, see
+> [docs/framework/efll-v2-spec.md](../framework/efll-v2-spec.md) and
+> [CANON.md](../../CANON.md) **D7**.
+
 # Roadmap
 
 # Phase 0 — Define the Educational Scope

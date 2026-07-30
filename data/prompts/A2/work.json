@@ -1,0 +1,34 @@
+{
+  "level": "A2",
+  "theme": "work",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Pair share: 'Describe a typical day at work or school' in 90 seconds."
+    },
+    {
+      "phase": 2,
+      "prompt": "Listen to a 3-min 'day in the life' podcast for a beginner job (barista, nanny, retail). Note 6 work verbs."
+    },
+    {
+      "phase": 3,
+      "prompt": "Present simple vs. present continuous: 'I usually work at 9 AM' vs. 'I'm working on a project this week.'"
+    },
+    {
+      "phase": 4,
+      "prompt": "Pair gap-fill with both tenses: 'I usually ___ at 9, but this week I ___ from home.' 8 sentences."
+    },
+    {
+      "phase": 5,
+      "prompt": "Email writing in pairs: 'You can't come to a meeting. Write to your boss.' Compare with another pair."
+    },
+    {
+      "phase": 6,
+      "prompt": "Pair email exchange: each reads the other's email and notes one strength + one fix."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read 2 LinkedIn 'day in the life' posts in English. Note the tense shifts. Bring observations next class."
+    }
+  ]
+}

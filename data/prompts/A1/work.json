@@ -1,0 +1,34 @@
+{
+  "level": "A1",
+  "theme": "work",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Around the room: 'I'm a ___. I study or work at ___.' Each learner shares one work or study fact."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read 6 LinkedIn profile headlines aloud. Note job titles and one verb for each ('I help,' 'I design,' 'I teach')."
+    },
+    {
+      "phase": 3,
+      "prompt": "Present simple + occupation vocabulary. Inductive: 'A teacher TEACHES. A designer DESIGNS.' What's the pattern?"
+    },
+    {
+      "phase": 4,
+      "prompt": "Pair guessing game: 'I help sick people. I work in a hospital.' Partner guesses the job. 5 rounds each."
+    },
+    {
+      "phase": 5,
+      "prompt": "Job fair role-play: pairs swap business cards (made on paper). 'What do you do?' 'I'm a ___. I work at ___.'"
+    },
+    {
+      "phase": 6,
+      "prompt": "Board errors from Phase 5: 'I am a engineer' vs. 'I am an engineer'. Class corrects."
+    },
+    {
+      "phase": 7,
+      "prompt": "Find 3 LinkedIn profiles in English in your network. Note the headline structure. Bring one next class."
+    }
+  ]
+}

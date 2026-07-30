@@ -1,0 +1,34 @@
+{
+  "level": "C1",
+  "theme": "media",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Quote response: 'Television has lifted the playwright's burden of constructing a plot.' 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a 1200-word film essay (e.g., Reverse Shot, Senses of Cinema). Map argument and identify theoretical vocabulary."
+    },
+    {
+      "phase": 3,
+      "prompt": "Theoretical framing: auteur theory, genre as ideology, the gaze, postmodern pastiche. When framework enables critique."
+    },
+    {
+      "phase": 4,
+      "prompt": "Apply-a-theory writing: take a theoretical lens and write a 100-word reading of a film. Pair exchange."
+    },
+    {
+      "phase": 5,
+      "prompt": "Film-theory plenary: 5-min argued reading of a film through a chosen lens. Group offers counter-readings."
+    },
+    {
+      "phase": 6,
+      "prompt": "Counter-reading peer review: partner offers the strongest alternative reading to one Phase 5 claim."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one Backlisted-listed academic essay. Identify the theoretical frame deployed."
+    }
+  ]
+}

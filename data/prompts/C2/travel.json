@@ -1,0 +1,34 @@
+{
+  "level": "C2",
+  "theme": "travel",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Travel writing is colonial.' Defend, refute, or complicate in 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a Rebecca Solnit or Bruce Chatwin essay. Map voice, register, and the relationship between place and meaning."
+    },
+    {
+      "phase": 3,
+      "prompt": "Lyrical register, controlled metaphor, and meditative pacing. When prose slows for resonance."
+    },
+    {
+      "phase": 4,
+      "prompt": "Pastiche: write 150 words in Solnit's voice describing a Brazilian landscape. Share aloud."
+    },
+    {
+      "phase": 5,
+      "prompt": "Travel-essay reading: each learner reads aloud a 500-word original travel essay. Group offers critical literary response."
+    },
+    {
+      "phase": 6,
+      "prompt": "Stylistic peer review: partner identifies the strongest and weakest stylistic risk taken."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one full Solnit, Theroux, or Chatwin chapter. Identify the writer's signature stylistic move."
+    }
+  ]
+}

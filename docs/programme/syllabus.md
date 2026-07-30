@@ -1,8 +1,23 @@
+> **Reconciled against [CANON.md](../../CANON.md).** This document is one concrete programme
+> built on the EFLL framework, not the framework itself — the framework spans A1–C2, this course
+> covers A2→C1 (**D5**). Three corrections have been applied inline:
+>
+> - The strand percentages in each level overview now come from the canonical per-level hour
+>   budget in [`data/levels.json`](../../data/levels.json) (**D3**). The earlier figures, and the
+>   flat "2h per strand per unit" claim, were withdrawn — the budget is a per-level allocation
+>   across 60 contact hours, not a per-unit one.
+> - The archetype count read "Seven" above a table of eight (**D2**).
+> - The archetype names below are the `aka` set. Canonical identity is positional,
+>   `archetype.1`–`archetype.8`; resolve by id, never by name, because "Productive Stretch"
+>   names two different positions across the two vocabularies (**D2**).
+>
+> Machine-readable form: [`data/programme/units.json`](../../data/programme/units.json).
+
 # Course Syllabus
 
 *Structured table of contents for the A2 → C1 programme, with optional Cambridge B2 First and C1 Advanced bridge terms.*
 
-*Built on the architecture established in the macro-to-micro brainstorm and the framework: 6 durable themes × 8 archetypes per unit × 7-phase 60-min lessons × Nation's four strands at 25% each.*
+*Built on the EFLL framework: 6 durable themes × 8 archetypes per unit × 7-phase 60-min lessons × Nation's four strands, budgeted per level.*
 
 ---
 
@@ -12,7 +27,7 @@
 
 **Pacing assumption:** 2 lessons per week (60 min each) ≈ 48 active weeks per level ≈ 1 calendar year per level. Full A2 → C1 sweep ≈ 4 years of part-time study, consistent with Cambridge English guided-hours estimates once informal-input hours are added.
 
-**Seven archetypes that structure every 8-lesson unit:**
+**Eight archetypes that structure every 8-lesson unit** (positional ids — resolve by id, not by name):
 
 | # | Archetype | Phase emphasis | Function |
 | --- | --- | --- | --- |
@@ -27,7 +42,7 @@
 
 **Six durable themes, each appearing twice per level (spiral curriculum):** Identity & Belonging · Daily Life & Routines · Work & Study · Travel & Place · Media & Story · Society & Ideas.
 
-**Strand budget per unit (8 hours):** Meaning-focused input 2h · Meaning-focused output 2h · Language-focused learning 2h · Fluency development 2h.
+**Strand budget:** allocated per level across 60 contact hours, not per unit — see the level overviews below and `data/levels.json`. Individual units deviate freely; the archetype sequence is how that deviation is organised.
 
 **Translanguaging policy:** L1 Portuguese permitted in Phase 3 (Focus on Form) and Phase 6 (Feedback) of every lesson, plus homework instructions. English-only in Phases 1, 2, 4, 5, 7.
 
@@ -94,7 +109,7 @@
 
 **Exit profile:** Solid A2; can handle transactional and personal situations in present, past, and basic future; can produce 100–150 word texts on familiar topics; can sustain 3–5 minute conversations on personal themes; receptive vocabulary ≈1,000 word families, productive ≈600.
 
-**Strand emphasis at A2:** Slightly weighted towards meaning-focused input (30%) and fluency development (30%) over language-focused learning (20%) and meaning-focused output (20%) — reflecting the need to rebuild basic processing automaticity before pushing complex output.
+**Strand emphasis at A2** (18h input · 15h output · 15h form · 12h fluency per 60h = 30% / 25% / 25% / 20%): weighted towards meaning-focused input, reflecting the need to rebuild basic processing automaticity before pushing complex output.
 
 **L1 transfer points addressed at this level:** Final-consonant epenthesis (recurrent); /θ/ /ð/ realisation; vowel length contrasts; -ed and -s ending pronunciation; 3rd person -s; modal + bare infinitive; question formation; basic article use; false cognates (1st round).
 
@@ -107,29 +122,29 @@
 > Focus: rebuild the basics around the learner's actual life. Present-time and simple-past competence. Minimum cognitive overhead; maximum repetition of high-frequency patterns.
 > 
 
-[Unit 1 — Self and Routine (Identity & Belonging)](Course%20Syllabus/Unit%201%20%E2%80%94%20Self%20and%20Routine%20(Identity%20&%20Belonging)%20363b147ee880802bbd03f360a22751e8.md)
+[Unit 1 — Self and Routine (Identity & Belonging)](./units/unit-01-self-and-routine.md)
 
-[Unit 2 — My City, My Day (Daily Life & Routines)](Course%20Syllabus/Unit%202%20%E2%80%94%20My%20City,%20My%20Day%20(Daily%20Life%20&%20Routines)%20363b147ee880804eab96dbd08b3d7065.md)
+[Unit 2 — My City, My Day (Daily Life & Routines)](./units/unit-02-my-city-my-day.md)
 
-[Unit 3 — Where I'm From (Travel & Place)](Course%20Syllabus/Unit%203%20%E2%80%94%20Where%20I'm%20From%20(Travel%20&%20Place)%20363b147ee8808093926ec36abade1b85.md)
+[Unit 3 — Where I'm From (Travel & Place)](./units/unit-03-where-im-from.md)
 
-[Unit 4 — Last Week (Daily Life & Routines, 2nd appearance)](Course%20Syllabus/Unit%204%20%E2%80%94%20Last%20Week%20(Daily%20Life%20&%20Routines,%202nd%20app%20363b147ee880803084abefa78375b45b.md)
+[Unit 4 — Last Week (Daily Life & Routines, 2nd appearance)](./units/unit-04-last-week.md)
 
-[Unit 5 — People I Know (Identity & Belonging, 2nd)](Course%20Syllabus/Unit%205%20%E2%80%94%20People%20I%20Know%20(Identity%20&%20Belonging,%202nd)%20363b147ee8808027a8b7c42e63757363.md)
+[Unit 5 — People I Know (Identity & Belonging, 2nd)](./units/unit-05-people-i-know.md)
 
-[Unit 6 — What I Do (Work & Study, 1st)](Course%20Syllabus/Unit%206%20%E2%80%94%20What%20I%20Do%20(Work%20&%20Study,%201st)%20363b147ee88080649892fa266c444ad1.md)
+[Unit 6 — What I Do (Work & Study, 1st)](./units/unit-06-what-i-do.md)
 
-[Unit 7 — Plans (Travel & Place, 2nd)](Course%20Syllabus/Unit%207%20%E2%80%94%20Plans%20(Travel%20&%20Place,%202nd)%20363b147ee880807da9a4c73a25b0179b.md)
+[Unit 7 — Plans (Travel & Place, 2nd)](./units/unit-07-plans.md)
 
-[Unit 8 — Stories I Love (Media & Story, 1st)](Course%20Syllabus/Unit%208%20%E2%80%94%20Stories%20I%20Love%20(Media%20&%20Story,%201st)%20363b147ee880804b80ebd8b8dd5aba6a.md)
+[Unit 8 — Stories I Love (Media & Story, 1st)](./units/unit-08-stories-i-love.md)
 
-[Unit 9 — Choices (Society & Ideas, 1st)](Course%20Syllabus/Unit%209%20%E2%80%94%20Choices%20(Society%20&%20Ideas,%201st)%20363b147ee88080aebbddc82275806d28.md)
+[Unit 9 — Choices (Society & Ideas, 1st)](./units/unit-09-choices.md)
 
-[Unit 10 — Workplaces (Work & Study, 2nd)](Course%20Syllabus/Unit%2010%20%E2%80%94%20Workplaces%20(Work%20&%20Study,%202nd)%20363b147ee8808090a140ed3d3f4f105e.md)
+[Unit 10 — Workplaces (Work & Study, 2nd)](./units/unit-10-workplaces.md)
 
-[Unit 11 — Memories (Media & Story, 2nd)](Course%20Syllabus/Unit%2011%20%E2%80%94%20Memories%20(Media%20&%20Story,%202nd)%20363b147ee88080e2a78de0c6f7060e15.md)
+[Unit 11 — Memories (Media & Story, 2nd)](./units/unit-11-memories.md)
 
-[Unit 12 — Looking Forward (Society & Ideas, 2nd)](Course%20Syllabus/Unit%2012%20%E2%80%94%20Looking%20Forward%20(Society%20&%20Ideas,%202nd)%20363b147ee8808031b74cd367864f1a62.md)
+[Unit 12 — Looking Forward (Society & Ideas, 2nd)](./units/unit-12-looking-forward.md)
 
 ## Level B1 — Voice Emergence
 
@@ -139,7 +154,7 @@
 
 **Exit profile:** Solid B1; can sustain conversations on familiar topics; can produce 200–250 word texts with discourse coherence; can handle most travel and routine work situations; receptive vocabulary ≈2,000 word families, productive ≈1,200; emerging competence with conditional, perfective aspect, modality, and reported speech.
 
-**Strand emphasis at B1:** Even 25% across all four — the intermediate plateau begins here; risks include over-emphasis on grammar (sliding back to language-focused-only) or under-emphasis on form (fluency-only stagnation).
+**Strand emphasis at B1** (18h input · 18h output · 12h form · 12h fluency per 60h = 30% / 30% / 20% / 20%): input and output now carry equal, dominant weight. The intermediate plateau begins here; risks include over-emphasis on grammar (sliding back to language-focused-only) or under-emphasis on form (fluency-only stagnation).
 
 **L1 transfer points addressed at this level:** Word stress on Latinate vocabulary (1st sustained treatment); present perfect vs past simple contrast; tense backshift in reported speech; modal contrast and politeness; article system (2nd treatment, deeper); verb pattern memorisation (gerund vs infinitive).
 
@@ -152,29 +167,29 @@
 > Focus: present perfect (the highest-leverage B1 grammar target), narrative extension into past continuous and past perfect, modal differentiation, and modality of obligation.
 > 
 
-[Unit 13 — Who I'm Becoming (Identity & Belonging, 1st at B1)](Course%20Syllabus/Unit%2013%20%E2%80%94%20Who%20I'm%20Becoming%20(Identity%20&%20Belonging,%20%20363b147ee880802fa2eded9bf3bb2d24.md)
+[Unit 13 — Who I'm Becoming (Identity & Belonging, 1st at B1)](./units/unit-13-who-im-becoming.md)
 
-[Unit 14 — What Happened (Media & Story, 1st at B1)](Course%20Syllabus/Unit%2014%20%E2%80%94%20What%20Happened%20(Media%20&%20Story,%201st%20at%20B1)%20363b147ee8808059bdeee64dd28eddca.md)
+[Unit 14 — What Happened (Media & Story, 1st at B1)](./units/unit-14-what-happened.md)
 
-[Unit 15 — Travel Stories (Travel & Place, 1st at B1)](Course%20Syllabus/Unit%2015%20%E2%80%94%20Travel%20Stories%20(Travel%20&%20Place,%201st%20at%20B%20363b147ee88080a7a424ea5ce475a44e.md)
+[Unit 15 — Travel Stories (Travel & Place, 1st at B1)](./units/unit-15-travel-stories.md)
 
-[Unit 16 — Daily Negotiations (Daily Life & Routines, 1st at B1)](Course%20Syllabus/Unit%2016%20%E2%80%94%20Daily%20Negotiations%20(Daily%20Life%20&%20Routine%20363b147ee88080199062d990599274fa.md)
+[Unit 16 — Daily Negotiations (Daily Life & Routines, 1st at B1)](./units/unit-16-daily-negotiations.md)
 
-[Unit 17 — What If (Society & Ideas, 1st at B1)](Course%20Syllabus/Unit%2017%20%E2%80%94%20What%20If%20(Society%20&%20Ideas,%201st%20at%20B1)%20363b147ee88080b084a2dcdc35df6287.md)
+[Unit 17 — What If (Society & Ideas, 1st at B1)](./units/unit-17-what-if.md)
 
-[Unit 18 — Work Worlds (Work & Study, 1st at B1)](Course%20Syllabus/Unit%2018%20%E2%80%94%20Work%20Worlds%20(Work%20&%20Study,%201st%20at%20B1)%20363b147ee880800482d0f444e8c15da1.md)
+[Unit 18 — Work Worlds (Work & Study, 1st at B1)](./units/unit-18-work-worlds.md)
 
-[Unit 19 — Voices and Opinions (Media & Story, 2nd at B1)](Course%20Syllabus/Unit%2019%20%E2%80%94%20Voices%20and%20Opinions%20(Media%20&%20Story,%202nd%20%20363b147ee88080c58daadb391db65a75.md)
+[Unit 19 — Voices and Opinions (Media & Story, 2nd at B1)](./units/unit-19-voices-and-opinions.md)
 
-[Unit 20 — Decisions (Daily Life & Routines, 2nd at B1)](Course%20Syllabus/Unit%2020%20%E2%80%94%20Decisions%20(Daily%20Life%20&%20Routines,%202nd%20at%20363b147ee88080049d54de077c80fd5c.md)
+[Unit 20 — Decisions (Daily Life & Routines, 2nd at B1)](./units/unit-20-decisions.md)
 
-[Unit 21 — My Identity, Multiplied (Identity & Belonging, 2nd at B1)](Course%20Syllabus/Unit%2021%20%E2%80%94%20My%20Identity,%20Multiplied%20(Identity%20&%20Belo%20363b147ee8808021a64deec5b3ef673e.md)
+[Unit 21 — My Identity, Multiplied (Identity & Belonging, 2nd at B1)](./units/unit-21-my-identity-multiplied.md)
 
-[Unit 22 — The Way Things Work (Work & Study, 2nd at B1)](Course%20Syllabus/Unit%2022%20%E2%80%94%20The%20Way%20Things%20Work%20(Work%20&%20Study,%202nd%20a%20363b147ee8808000a033d335d694da1f.md)
+[Unit 22 — The Way Things Work (Work & Study, 2nd at B1)](./units/unit-22-the-way-things-work.md)
 
-[Unit 23 — Places That Shape Us (Travel & Place, 2nd at B1)](Course%20Syllabus/Unit%2023%20%E2%80%94%20Places%20That%20Shape%20Us%20(Travel%20&%20Place,%202n%20363b147ee88080869177cb96232b406a.md)
+[Unit 23 — Places That Shape Us (Travel & Place, 2nd at B1)](./units/unit-23-places-that-shape-us.md)
 
-[Unit 24 — Looking Back, Looking Forward (Society & Ideas, 2nd at B1)](Course%20Syllabus/Unit%2024%20%E2%80%94%20Looking%20Back,%20Looking%20Forward%20(Society%20&%20363b147ee880803d8ef4c48b515f59f9.md)
+[Unit 24 — Looking Back, Looking Forward (Society & Ideas, 2nd at B1)](./units/unit-24-looking-back-looking-forward.md)
 
 ## Level B2 — Functional Independence
 
@@ -184,7 +199,7 @@
 
 **Exit profile:** Solid B2; handles abstract topics, hypothetical reasoning, and most professional communication; produces 300–400 word texts with discourse-level cohesion; receptive vocabulary ≈3,500 word families, productive ≈2,000; competent with mixed conditionals, advanced reporting, hedging, phrasal verbs in productive use, cleft sentences.
 
-**Strand emphasis at B2:** Slight shift toward meaning-focused output (30%) and language-focused learning (25%); input (25%) and fluency development (20%). Reasoning: B2 is where productive range expands and where focused form work yields highest returns.
+**Strand emphasis at B2** (18h input · 18h output · 10h form · 14h fluency per 60h = 30% / 30% / 16.7% / 23.3%): form work drops and fluency rises. B2 is where productive range expands, so the gains come from using what is known rather than from adding more rules.
 
 **L1 transfer points addressed at this level:** Information packaging (1st treatment); register awareness; modal perfect meaning; phrasal verb stress; hedging and politeness register; article system (3rd treatment — generic vs specific).
 
@@ -195,29 +210,29 @@
 > Focus: mixed conditionals, wishes, advanced reported speech, discourse markers, productive phrasal verbs. The grammar that B2 students typically know about but can't yet use.
 > 
 
-[Unit 25 — The Self in Context (Identity & Belonging, 1st at B2)](Course%20Syllabus/Unit%2025%20%E2%80%94%20The%20Self%20in%20Context%20(Identity%20&%20Belongin%20363b147ee88080f49ea6fec3b50951ec.md)
+[Unit 25 — The Self in Context (Identity & Belonging, 1st at B2)](./units/unit-25-the-self-in-context.md)
 
-[Unit 26 — The News I Read (Media & Story, 1st at B2)](Course%20Syllabus/Unit%2026%20%E2%80%94%20The%20News%20I%20Read%20(Media%20&%20Story,%201st%20at%20B%20363b147ee8808010a40efc74409c49a7.md)
+[Unit 26 — The News I Read (Media & Story, 1st at B2)](./units/unit-26-the-news-i-read.md)
 
-[Unit 27 — Mobility and Migration (Travel & Place, 1st at B2)](Course%20Syllabus/Unit%2027%20%E2%80%94%20Mobility%20and%20Migration%20(Travel%20&%20Place,%20%20363b147ee880808ab301c1d9f57d96af.md)
+[Unit 27 — Mobility and Migration (Travel & Place, 1st at B2)](./units/unit-27-mobility-and-migration.md)
 
-[Unit 28 — Workplace Realities (Work & Study, 1st at B2)](Course%20Syllabus/Unit%2028%20%E2%80%94%20Workplace%20Realities%20(Work%20&%20Study,%201st%20a%20363b147ee88080719653f25f3dd6123c.md)
+[Unit 28 — Workplace Realities (Work & Study, 1st at B2)](./units/unit-28-workplace-realities.md)
 
-[Unit 29 — Arguments and Counter-Arguments (Society & Ideas, 1st at B2)](Course%20Syllabus/Unit%2029%20%E2%80%94%20Arguments%20and%20Counter-Arguments%20(Society%20363b147ee880805c83b8d4d6abc6bbe3.md)
+[Unit 29 — Arguments and Counter-Arguments (Society & Ideas, 1st at B2)](./units/unit-29-arguments-and-counter-arguments.md)
 
-[Unit 30 — Routines, Habits, Patterns (Daily Life & Routines, 1st at B2)](Course%20Syllabus/Unit%2030%20%E2%80%94%20Routines,%20Habits,%20Patterns%20(Daily%20Life%20&%20363b147ee88080728e02edd9765986ab.md)
+[Unit 30 — Routines, Habits, Patterns (Daily Life & Routines, 1st at B2)](./units/unit-30-routines-habits-patterns.md)
 
-[Unit 31 — Imagining Otherwise (Media & Story, 2nd at B2)](Course%20Syllabus/Unit%2031%20%E2%80%94%20Imagining%20Otherwise%20(Media%20&%20Story,%202nd%20%20363b147ee880809fb847fba01c7c1b48.md)
+[Unit 31 — Imagining Otherwise (Media & Story, 2nd at B2)](./units/unit-31-imagining-otherwise.md)
 
-[Unit 32 — Careers in Flux (Work & Study, 2nd at B2)](Course%20Syllabus/Unit%2032%20%E2%80%94%20Careers%20in%20Flux%20(Work%20&%20Study,%202nd%20at%20B2%20363b147ee880803c9efdc6cb82339e58.md)
+[Unit 32 — Careers in Flux (Work & Study, 2nd at B2)](./units/unit-32-careers-in-flux.md)
 
-[Unit 33 — The Environments We Inhabit (Travel & Place, 2nd at B2)](Course%20Syllabus/Unit%2033%20%E2%80%94%20The%20Environments%20We%20Inhabit%20(Travel%20&%20Pl%20363b147ee880800a840ec95a55b4c9ca.md)
+[Unit 33 — The Environments We Inhabit (Travel & Place, 2nd at B2)](./units/unit-33-the-environments-we-inhabit.md)
 
-[Unit 34 — Identity Under Pressure (Identity & Belonging, 2nd at B2)](Course%20Syllabus/Unit%2034%20%E2%80%94%20Identity%20Under%20Pressure%20(Identity%20&%20Belo%20363b147ee8808091bbbafc35a37fff80.md)
+[Unit 34 — Identity Under Pressure (Identity & Belonging, 2nd at B2)](./units/unit-34-identity-under-pressure.md)
 
-[Unit 35 — Mediated Lives (Media & Story, 2nd appearance at B2 — slot reused for advanced article work)](Course%20Syllabus/Unit%2035%20%E2%80%94%20Mediated%20Lives%20(Media%20&%20Story,%202nd%20appea%20363b147ee88080b5a825deeb5fd96939.md)
+[Unit 35 — Mediated Lives (Media & Story, 2nd appearance at B2 — slot reused for advanced article work)](./units/unit-35-mediated-lives.md)
 
-[Unit 36 — The Future We Build (Society & Ideas, 2nd at B2)](Course%20Syllabus/Unit%2036%20%E2%80%94%20The%20Future%20We%20Build%20(Society%20&%20Ideas,%202n%20363b147ee880805f8dcdee245f96debd.md)
+[Unit 36 — The Future We Build (Society & Ideas, 2nd at B2)](./units/unit-36-the-future-we-build.md)
 
 ## Level C1 — Sophistication and Range
 
@@ -227,7 +242,7 @@
 
 **Exit profile:** Solid C1; handles sophisticated abstract discourse including academic and professional registers; produces 400–500 word texts with discourse-level sophistication; receptive vocabulary ≈5,500 word families (mid-frequency range), productive ≈3,000; competent with advanced cleft and pseudo-cleft, full inversion range, sophisticated reporting and hedging, productive idiomatic language.
 
-**Strand emphasis at C1:** Slight weighting toward meaning-focused output (30%) and language-focused learning (30%); input (20%) and fluency development (20%). At C1 the learner is past the input-saturation point — productive sophistication and precision matter more than additional input volume.
+**Strand emphasis at C1** (20h input · 18h output · 8h form · 14h fluency per 60h = 33.3% / 30% / 13.3% / 23.3%): form work falls to its lowest sustained level while input rises. At C1 precision comes from volume and range rather than from further explicit instruction.
 
 **L1 transfer points addressed at this level:** Information packaging (2nd treatment, more advanced); register-marked pronunciation choices; hedging precision; idiom register awareness; nominalisation in formal writing; paragraph-level cohesion.
 
@@ -238,36 +253,36 @@
 > Focus: register, participle clauses, advanced cleft, sophisticated reporting. The structures that mark C1 as more than "B2 with more vocabulary."
 > 
 
-[Unit 37 — Voice and Register (Identity & Belonging, 1st at C1)](Course%20Syllabus/Unit%2037%20%E2%80%94%20Voice%20and%20Register%20(Identity%20&%20Belonging%20363b147ee8808038addbdc83b8c12d86.md)
+[Unit 37 — Voice and Register (Identity & Belonging, 1st at C1)](./units/unit-37-voice-and-register.md)
 
-[Unit 38 — Long-Form Stories (Media & Story, 1st at C1)](Course%20Syllabus/Unit%2038%20%E2%80%94%20Long-Form%20Stories%20(Media%20&%20Story,%201st%20at%20363b147ee88080ac9388cf736667e1d9.md)
+[Unit 38 — Long-Form Stories (Media & Story, 1st at C1)](./units/unit-38-long-form-stories.md)
 
-[Unit 39 — Mobility, Power, Place (Travel & Place, 1st at C1)](Course%20Syllabus/Unit%2039%20%E2%80%94%20Mobility,%20Power,%20Place%20(Travel%20&%20Place,%20%20363b147ee880802cbebecd95a8bfe37f.md)
+[Unit 39 — Mobility, Power, Place (Travel & Place, 1st at C1)](./units/unit-39-mobility-power-place.md)
 
-[Unit 40 — Professional Voice (Work & Study, 1st at C1)](Course%20Syllabus/Unit%2040%20%E2%80%94%20Professional%20Voice%20(Work%20&%20Study,%201st%20at%20363b147ee8808069b476f5848426f591.md)
+[Unit 40 — Professional Voice (Work & Study, 1st at C1)](./units/unit-40-professional-voice.md)
 
-[Unit 41 — Public Arguments (Society & Ideas, 1st at C1)](Course%20Syllabus/Unit%2041%20%E2%80%94%20Public%20Arguments%20(Society%20&%20Ideas,%201st%20a%20363b147ee88080a8a32fc8472190334f.md)
+[Unit 41 — Public Arguments (Society & Ideas, 1st at C1)](./units/unit-41-public-arguments.md)
 
-[Unit 42 — Texture of Everyday Life (Daily Life & Routines, 1st at C1)](Course%20Syllabus/Unit%2042%20%E2%80%94%20Texture%20of%20Everyday%20Life%20(Daily%20Life%20&%20R%20363b147ee880807fae88fda9d731b1a4.md)
+[Unit 42 — Texture of Everyday Life (Daily Life & Routines, 1st at C1)](./units/unit-42-texture-of-everyday-life.md)
 
-[Unit 43 — Stories That Travel (Media & Story, 2nd at C1)](Course%20Syllabus/Unit%2043%20%E2%80%94%20Stories%20That%20Travel%20(Media%20&%20Story,%202nd%20%20363b147ee88080c099c6e5f2356176b7.md)
+[Unit 43 — Stories That Travel (Media & Story, 2nd at C1)](./units/unit-43-stories-that-travel.md)
 
-[Unit 44 — Work and Its Discontents (Work & Study, 2nd at C1)](Course%20Syllabus/Unit%2044%20%E2%80%94%20Work%20and%20Its%20Discontents%20(Work%20&%20Study,%20%20363b147ee88080feb422c4000cf920e5.md)
+[Unit 44 — Work and Its Discontents (Work & Study, 2nd at C1)](./units/unit-44-work-and-its-discontents.md)
 
-[Unit 45 — Identity in a Globalised World (Identity & Belonging, 2nd at C1)](Course%20Syllabus/Unit%2045%20%E2%80%94%20Identity%20in%20a%20Globalised%20World%20(Identity%20363b147ee88080ee96f9fd0437d2a94a.md)
+[Unit 45 — Identity in a Globalised World (Identity & Belonging, 2nd at C1)](./units/unit-45-identity-in-a-globalised-world.md)
 
-[Unit 46 — The Politics of Place (Travel & Place, 2nd at C1)](Course%20Syllabus/Unit%2046%20%E2%80%94%20The%20Politics%20of%20Place%20(Travel%20&%20Place,%202%20363b147ee88080468d4ce6bb4bfbb98e.md)
+[Unit 46 — The Politics of Place (Travel & Place, 2nd at C1)](./units/unit-46-the-politics-of-place.md)
 
-[Unit 47 — Public Discourse and Its Limits (Society & Ideas, 2nd at C1)](Course%20Syllabus/Unit%2047%20%E2%80%94%20Public%20Discourse%20and%20Its%20Limits%20(Society%20363b147ee88080919868c929bd0bf545.md)
+[Unit 47 — Public Discourse and Its Limits (Society & Ideas, 2nd at C1)](./units/unit-47-public-discourse-and-its-limits.md)
 
-[Unit 48 — Synthesis (Society & Ideas, 2nd appearance functioning as level capstone)](Course%20Syllabus/Unit%2048%20%E2%80%94%20Synthesis%20(Society%20&%20Ideas,%202nd%20appearan%20363b147ee88080b8a2d8fb8373926934.md)
+[Unit 48 — Synthesis (Society & Ideas, 2nd appearance functioning as level capstone)](./units/unit-48-synthesis.md)
 
-[Bridge term — Cambridge B2 First](Course%20Syllabus/Bridge%20term%20%E2%80%94%20Cambridge%20B2%20First%20363b147ee88080febea4dce4d8101dc9.md)
+[Bridge term — Cambridge B2 First](./bridge-b2-first.md)
 
-[Bridge term — Cambridge C1 Advanced](Course%20Syllabus/Bridge%20term%20%E2%80%94%20Cambridge%20C1%20Advanced%20363b147ee880801ab042dfa55f370c1a.md)
+[Bridge term — Cambridge C1 Advanced](./bridge-c1-advanced.md)
 
-[Appendix A — L1 transfer curriculum map](Course%20Syllabus/Appendix%20A%20%E2%80%94%20L1%20transfer%20curriculum%20map%20363b147ee8808080a14cf9bf487b18e4.md)
+[Appendix A — L1 transfer curriculum map](./appendices/l1-transfer.md)
 
-[Appendix B — Assessment timeline](Course%20Syllabus/Appendix%20B%20%E2%80%94%20Assessment%20timeline%20363b147ee8808074a40af645d348a362.md)
+[Appendix B — Assessment timeline](./appendices/assessment-timeline.md)
 
-[Appendix C — Vocabulary band progression](Course%20Syllabus/Appendix%20C%20%E2%80%94%20Vocabulary%20band%20progression%20363b147ee88080328640fc480cd772b2.md)
+[Appendix C — Vocabulary band progression](./appendices/vocabulary-bands.md)

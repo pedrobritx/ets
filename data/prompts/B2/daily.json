@@ -1,0 +1,34 @@
+{
+  "level": "B2",
+  "theme": "daily",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Brazil's eating culture is endangered.' Quick reaction in pairs (90 sec)."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a Bon Appétit feature (700 words) on food sustainability. Identify the author's argument and 3 supporting examples."
+    },
+    {
+      "phase": 3,
+      "prompt": "Modal verbs of speculation and probability for trends ('may be shifting,' 'is likely to,' 'could end up'). Hedge claims appropriately."
+    },
+    {
+      "phase": 4,
+      "prompt": "Statement transformation: rewrite 8 blunt claims as hedged versions appropriate to academic / journalistic register."
+    },
+    {
+      "phase": 5,
+      "prompt": "Panel discussion: 4 learners take roles (chef, nutritionist, environmentalist, consumer). 10-min discussion on food futures."
+    },
+    {
+      "phase": 6,
+      "prompt": "Peer transcription of one minute: identify 3 strong moves and 1 area for upgrade in partner's register."
+    },
+    {
+      "phase": 7,
+      "prompt": "Listen to one Huberman Lab episode segment on nutrition (15 min). Map 3 evidence-claim structures used."
+    }
+  ]
+}

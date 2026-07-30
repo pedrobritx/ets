@@ -1,0 +1,460 @@
+[
+  {
+    "level": "A1",
+    "theme": "identity",
+    "canDo": [
+      "introduce myself with name, age, nationality, family",
+      "say where I live and what I do",
+      "ask and answer basic personal questions"
+    ],
+    "informalInputBridge": [
+      "Peppa Pig with subtitles",
+      "Bluey",
+      "Simple Instagram captions"
+    ]
+  },
+  {
+    "level": "A1",
+    "theme": "daily",
+    "canDo": [
+      "name common foods, drinks, daily activities",
+      "tell the time and days",
+      "order in a restaurant"
+    ],
+    "informalInputBridge": [
+      "Cooking shorts on TikTok with captions",
+      "Sesame Street clips"
+    ]
+  },
+  {
+    "level": "A1",
+    "theme": "work",
+    "canDo": [
+      "say what I do for work or study",
+      "name school subjects, basic job titles",
+      "fill in a simple form"
+    ],
+    "informalInputBridge": [
+      "LinkedIn profile headlines",
+      "BBC Learning English (Lower Beginner)"
+    ]
+  },
+  {
+    "level": "A1",
+    "theme": "travel",
+    "canDo": [
+      "name countries, cities, basic directions",
+      "understand simple signs",
+      "book a room or ticket with basic phrases"
+    ],
+    "informalInputBridge": [
+      "Travel vlog intros",
+      "Google Maps in English",
+      "Airline boarding announcements"
+    ]
+  },
+  {
+    "level": "A1",
+    "theme": "media",
+    "canDo": [
+      "name film genres, hobbies, music styles",
+      "express simple likes and dislikes",
+      "understand song titles and basic lyrics"
+    ],
+    "informalInputBridge": [
+      "Pop songs with lyric videos (Taylor Swift, Coldplay)",
+      "Spotify interface in English"
+    ]
+  },
+  {
+    "level": "A1",
+    "theme": "society",
+    "canDo": [
+      "name weather, seasons, colors, basic emotions",
+      "understand very simple news headlines"
+    ],
+    "informalInputBridge": [
+      "Weather forecasts",
+      "Newsy headlines",
+      "Emoji-rich social posts"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "identity",
+    "canDo": [
+      "describe my family, friends, daily life in short connected sentences",
+      "talk about past experiences using simple past",
+      "express basic feelings and reasons"
+    ],
+    "informalInputBridge": [
+      "Family/lifestyle vlogs (simple expat content)",
+      "Short Instagram Reels with captions"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "daily",
+    "canDo": [
+      "describe my home, neighborhood, weekly routine",
+      "make plans and arrangements",
+      "handle most everyday shopping and service encounters"
+    ],
+    "informalInputBridge": [
+      "Cooking with Babish Basics",
+      "Trader Joe's hauls",
+      "Subtitled restaurant reviews"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "work",
+    "canDo": [
+      "describe my job or studies and explain what I do day to day",
+      "talk about past and future plans",
+      "write a short email or message at work"
+    ],
+    "informalInputBridge": [
+      "LinkedIn \"day in the life\" posts",
+      "Simple business English podcasts"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "travel",
+    "canDo": [
+      "describe a trip I have taken",
+      "book travel, ask for directions, deal with airport situations",
+      "compare two places"
+    ],
+    "informalInputBridge": [
+      "Rick Steves' Europe",
+      "Budget-travel YouTube channels",
+      "Airline safety videos"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "media",
+    "canDo": [
+      "retell the plot of a film or series in simple terms",
+      "describe characters and opinions",
+      "understand most of a children's or YA series with subtitles"
+    ],
+    "informalInputBridge": [
+      "Stranger Things S1 (EN subs)",
+      "Avatar: The Last Airbender",
+      "Simplified Disney+ content"
+    ]
+  },
+  {
+    "level": "A2",
+    "theme": "society",
+    "canDo": [
+      "describe basic news topics",
+      "express simple opinions on familiar issues",
+      "understand short weather and local news segments"
+    ],
+    "informalInputBridge": [
+      "BBC Learning English 6 Minute English",
+      "Basic Vox Shorts",
+      "Weather + traffic news"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "identity",
+    "canDo": [
+      "narrate experiences, dreams, and ambitions in a connected way",
+      "discuss values and beliefs in familiar terms",
+      "give brief reasons for opinions"
+    ],
+    "informalInputBridge": [
+      "Personal essay YouTube (Casey Neistat-style vlogs)",
+      "TED-Ed animated shorts"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "daily",
+    "canDo": [
+      "manage most situations encountered while traveling or living abroad",
+      "discuss lifestyle choices (diet, exercise, sustainability)"
+    ],
+    "informalInputBridge": [
+      "Bon Appétit test kitchen",
+      "The Minimalists podcast (selected)"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "work",
+    "canDo": [
+      "participate in a meeting on a familiar topic",
+      "write a structured email, cover letter, or report",
+      "describe career goals and trajectory"
+    ],
+    "informalInputBridge": [
+      "Harvard Business Review short videos",
+      "Indeed Career Guide",
+      "LinkedIn Learning intros"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "travel",
+    "canDo": [
+      "handle complex travel situations (delays, complaints, recommendations)",
+      "describe places with cultural and historical context"
+    ],
+    "informalInputBridge": [
+      "Lonely Planet",
+      "Anthony Bourdain Parts Unknown (subs)",
+      "Travel podcasts"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "media",
+    "canDo": [
+      "follow most mainstream TV series with English subtitles",
+      "discuss film and series plots, themes, and characters",
+      "write a short review"
+    ],
+    "informalInputBridge": [
+      "Friends, The Office, Brooklyn Nine-Nine",
+      "The Watch podcast",
+      "Letterboxd reviews"
+    ]
+  },
+  {
+    "level": "B1",
+    "theme": "society",
+    "canDo": [
+      "follow the main points of news reports on familiar topics",
+      "express and justify opinions in informal discussion"
+    ],
+    "informalInputBridge": [
+      "Vox",
+      "Johnny Harris",
+      "Last Week Tonight (selected segments)",
+      "The Daily podcast"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "identity",
+    "canDo": [
+      "discuss personal values, identity, and life choices with nuance",
+      "participate in extended conversation with native speakers without strain"
+    ],
+    "informalInputBridge": [
+      "Modern Love podcast",
+      "The Moth storytelling",
+      "Long-form Instagram captions"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "daily",
+    "canDo": [
+      "discuss complex lifestyle topics (nutrition, fitness, finance, sustainability) with domain-specific vocabulary"
+    ],
+    "informalInputBridge": [
+      "Huberman Lab (selected)",
+      "The Financial Diet",
+      "Pick Up Limes"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "work",
+    "canDo": [
+      "run a meeting in English, give a structured presentation",
+      "handle workplace negotiation",
+      "write detailed professional documents"
+    ],
+    "informalInputBridge": [
+      "HBR IdeaCast",
+      "Lex Fridman Podcast (technical interviews)",
+      "Y Combinator talks"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "travel",
+    "canDo": [
+      "discuss intercultural experiences with depth",
+      "understand and use idiomatic regional varieties"
+    ],
+    "informalInputBridge": [
+      "Nomadic Matt",
+      "YouTube documentaries on specific cultures",
+      "Atlas Obscura"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "media",
+    "canDo": [
+      "follow most films and series without subtitles",
+      "discuss themes, cinematography, narrative structure"
+    ],
+    "informalInputBridge": [
+      "Succession, The Bear, Severance (without subtitles)",
+      "Every Frame a Painting"
+    ]
+  },
+  {
+    "level": "B2",
+    "theme": "society",
+    "canDo": [
+      "follow most TV news and current affairs",
+      "engage in argument on abstract topics",
+      "understand most editorial content"
+    ],
+    "informalInputBridge": [
+      "The Economist (audio edition)",
+      "Planet Money",
+      "Hidden Brain",
+      "The New York Times"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "identity",
+    "canDo": [
+      "discuss identity, culture, and ideology with subtlety and precision",
+      "use idiom and register flexibly"
+    ],
+    "informalInputBridge": [
+      "The Ezra Klein Show",
+      "Literary podcasts",
+      "Substack essays"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "daily",
+    "canDo": [
+      "engage with specialized lifestyle content (philosophy of food, slow living, neurodivergence discourse)"
+    ],
+    "informalInputBridge": [
+      "Conversations with Tyler",
+      "On Being",
+      "Specialist YouTube essayists"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "work",
+    "canDo": [
+      "function at near-native level in professional and academic contexts",
+      "write for publication or formal audiences"
+    ],
+    "informalInputBridge": [
+      "Academic journal podcasts",
+      "Conference recordings",
+      "Hacker News discussion threads"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "travel",
+    "canDo": [
+      "engage with literary travel writing, cultural criticism, geopolitics"
+    ],
+    "informalInputBridge": [
+      "Foreign Affairs",
+      "Literary travel books (Solnit, Theroux)",
+      "The Long Read (Guardian)"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "media",
+    "canDo": [
+      "analyze film, literature, and television with critical and theoretical vocabulary"
+    ],
+    "informalInputBridge": [
+      "Academic film criticism",
+      "Backlisted podcast",
+      "Essay films"
+    ]
+  },
+  {
+    "level": "C1",
+    "theme": "society",
+    "canDo": [
+      "follow complex argument across registers",
+      "engage with academic and policy discourse"
+    ],
+    "informalInputBridge": [
+      "The Atlantic",
+      "London Review of Books",
+      "The Tim Ferriss Show (long-form)",
+      "Academic Twitter"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "identity",
+    "canDo": [
+      "comprehend with ease virtually everything heard or read in this domain",
+      "differentiate finer shades of meaning even in complex situations"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "daily",
+    "canDo": [
+      "express myself spontaneously, fluently, and precisely on any everyday topic"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "work",
+    "canDo": [
+      "function indistinguishably from an educated native professional in any work or academic context"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "travel",
+    "canDo": [
+      "engage with travel and cultural discourse at full literary and academic depth"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "media",
+    "canDo": [
+      "analyze and discuss any media with full critical, theoretical, and stylistic vocabulary"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  },
+  {
+    "level": "C2",
+    "theme": "society",
+    "canDo": [
+      "summarize information from different sources, reconstructing arguments and accounts in a coherent presentation"
+    ],
+    "informalInputBridge": [
+      "Any English-language content for educated native audiences"
+    ]
+  }
+]

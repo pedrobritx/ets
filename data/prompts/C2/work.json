@@ -1,0 +1,34 @@
+{
+  "level": "C2",
+  "theme": "work",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'The professional self is a performance.' Defend, refute, complicate in 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a longform essay on labor and identity (e.g., from The Atlantic). Map argument and stylistic signatures."
+    },
+    {
+      "phase": 3,
+      "prompt": "Subordinate clause embedding and periodic sentences. When complex syntax aids precision."
+    },
+    {
+      "phase": 4,
+      "prompt": "Sentence-level rewriting: take 5 simple statements and embed them into complex periodic structures. Pair compare."
+    },
+    {
+      "phase": 5,
+      "prompt": "Plenary contribution: 6-min spoken position on the future of work. Group critical response."
+    },
+    {
+      "phase": 6,
+      "prompt": "Stylistic peer review: identify the most precise and the most imprecise sentence in Phase 5."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one academic article (~5000 words) on work and meaning. Bring one conceptual move next class."
+    }
+  ]
+}

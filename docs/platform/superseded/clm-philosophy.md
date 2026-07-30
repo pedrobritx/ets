@@ -1,3 +1,12 @@
+> **Superseded.** This is one of two overlapping Canonical Lesson Model documents in the
+> original export. Both are merged into
+> [docs/platform/canonical-lesson-model.md](../canonical-lesson-model.md), which is the
+> normative specification. This copy contributed the Rendering Profiles, Lesson Studio,
+> and block-lifecycle material, retained there as non-normative sections.
+>
+> Kept for provenance. Do not cite it as authority. See [CANON.md](../../../CANON.md)
+> decision **D4**.
+
 # Canonical Lesson Model (CLM)
 
 # Philosophy

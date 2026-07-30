@@ -1,0 +1,34 @@
+{
+  "level": "B2",
+  "theme": "work",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Pair share: 'Describe a workplace conflict you've witnessed' (real or invented). 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Listen to a 5-min Y Combinator talk excerpt. Map the speaker's three-part argument structure."
+    },
+    {
+      "phase": 3,
+      "prompt": "Discourse markers for argumentation: 'Granted, but...', 'That said,' 'On balance,' 'In the final analysis.'"
+    },
+    {
+      "phase": 4,
+      "prompt": "Argument scaffolding: take a position card and build 3 supporting points with appropriate connectors. Spoken delivery to partner."
+    },
+    {
+      "phase": 5,
+      "prompt": "Mini-presentation: each learner gives a 4-min talk proposing a workplace improvement. Group Q&A (3 min)."
+    },
+    {
+      "phase": 6,
+      "prompt": "Q&A audit: peers identify one place the presenter handled a question well and one place to improve."
+    },
+    {
+      "phase": 7,
+      "prompt": "Listen to one Lex Fridman interview segment (20 min). Identify the interviewer's question structure."
+    }
+  ]
+}

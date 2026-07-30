@@ -1,3 +1,12 @@
+> **Scope clarification.** This specification's *architecture* — patterns as data, with problem,
+> forces, solution, consequences, composition rules, and quality metrics — stands as written.
+>
+> Its implied neutrality about which pattern this project teaches with does not. The canonical
+> pedagogy is the 7-phase EFLL template, registered here as `pattern.efll.v2`
+> ([docs/framework/overview.md](../framework/overview.md)). PPP, ESA, TBLT, CLT, Dogme and the
+> Lexical Approach remain first-class library entries for comparison, adaptation, and teacher
+> training — none of them is the default. See [CANON.md](../../CANON.md) **D1**.
+
 # Pedagogical Pattern Library (PPL) Specification
 
 v1.0

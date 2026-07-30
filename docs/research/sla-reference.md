@@ -15,20 +15,20 @@
 
 ## Table of Contents
 
-1. [Input Hypothesis & Comprehension-Based Approaches](about:blank#1-input-hypothesis--comprehension-based-approaches)
-2. [Interaction Hypothesis & Negotiation of Meaning](about:blank#2-interaction-hypothesis--negotiation-of-meaning)
-3. [Output Hypothesis](about:blank#3-output-hypothesis)
-4. [Sociocultural Theory & Mediated Learning](about:blank#4-sociocultural-theory--mediated-learning)
-5. [Identity, Investment & Motivation](about:blank#5-identity-investment--motivation)
-6. [Noticing & Attention](about:blank#6-noticing--attention)
-7. [Corrective Feedback](about:blank#7-corrective-feedback)
-8. [Implicit vs. Explicit Knowledge & Instructed SLA](about:blank#8-implicit-vs-explicit-knowledge--instructed-sla)
-9. [Vocabulary Acquisition](about:blank#9-vocabulary-acquisition)
-10. [Translanguaging & the Multilingual Turn](about:blank#10-translanguaging--the-multilingual-turn)
-11. [Complex Dynamic Systems Theory (CDST)](about:blank#11-complex-dynamic-systems-theory-cdst)
-12. [Task-Based Language Teaching (TBLT)](about:blank#12-task-based-language-teaching-tblt)
-13. [Cross-Reference Table](about:blank#cross-reference-table)
-14. [Notes on Selection, Bias & Gaps](about:blank#notes-on-selection-bias--gaps)
+1. [Input Hypothesis & Comprehension-Based Approaches](#1-input-hypothesis--comprehension-based-approaches)
+2. [Interaction Hypothesis & Negotiation of Meaning](#2-interaction-hypothesis--negotiation-of-meaning)
+3. [Output Hypothesis](#3-output-hypothesis)
+4. [Sociocultural Theory & Mediated Learning](#4-sociocultural-theory--mediated-learning)
+5. [Identity, Investment & Motivation](#5-identity-investment--motivation)
+6. [Noticing & Attention](#6-noticing--attention)
+7. [Corrective Feedback](#7-corrective-feedback)
+8. [Implicit vs. Explicit Knowledge & Instructed SLA](#8-implicit-vs-explicit-knowledge--instructed-sla)
+9. [Vocabulary Acquisition](#9-vocabulary-acquisition)
+10. [Translanguaging & the Multilingual Turn](#10-translanguaging--the-multilingual-turn)
+11. [Complex Dynamic Systems Theory (CDST)](#11-complex-dynamic-systems-theory-cdst)
+12. [Task-Based Language Teaching (TBLT)](#12-task-based-language-teaching-tblt)
+13. [Cross-Reference Table](#cross-reference-table)
+14. [Notes on Selection, Bias & Gaps](#notes-on-selection-bias--gaps)
 
 ---
 

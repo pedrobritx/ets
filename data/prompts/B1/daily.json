@@ -1,0 +1,34 @@
+{
+  "level": "B1",
+  "theme": "daily",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Brainstorm in pairs: 'What does a healthy week look like for you?' List 5 elements."
+    },
+    {
+      "phase": 2,
+      "prompt": "Listen to a 5-min Bon Appétit clip on a recipe. Note signposting language ('First,' 'Once that's done,' 'Meanwhile')."
+    },
+    {
+      "phase": 3,
+      "prompt": "Sequencing adverbials + present passive for processes ('The onions ARE chopped'). When passive is natural in instructions."
+    },
+    {
+      "phase": 4,
+      "prompt": "Recipe reordering: 8 cut-up steps for a Brazilian dish (e.g., feijoada). Pairs sequence and justify."
+    },
+    {
+      "phase": 5,
+      "prompt": "Cook-along narration: in pairs, one learner walks through a recipe; partner asks 5 clarifying questions in real time."
+    },
+    {
+      "phase": 6,
+      "prompt": "Self-correction: each learner notes one place in Phase 5 where they paused or struggled. Share strategies in pairs."
+    },
+    {
+      "phase": 7,
+      "prompt": "Watch one Pick Up Limes video (10–12 min). Find 3 sequencing adverbials and 2 passive constructions."
+    }
+  ]
+}

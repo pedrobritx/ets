@@ -1,0 +1,306 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pedrobritx/ets/schemas/handout-content.schema.json",
+  "title": "Student Handout content for one macro cell",
+  "description": "data/content/{level}/{theme}.json — the printable Student Handout entries for all 7 phases of one macro cell, per docs/framework/efll-v2-spec.md §5–9.\n\nThe per-phase tier policy is enforced structurally. Phases 2, 3, 4 and 6 carry three tiers (note ≤5 min · brief 6–9 · full ≥10) selected at render time from the archetype's phaseMinutes, plus an answer key. Phases 1, 5 and 7 are tierless by design: a warm-up, a communicative task, and a noticing log do not become different artifacts when time is short, they just get smaller. Compressing a task into a reference note would destroy the non-linguistic outcome Ellis's task definition requires.\n\nplan.example is deliberately absent: the phase prompt lives in data/prompts/ and is not duplicated here (CANON.md D8).",
+
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["level", "theme", "phases"],
+  "properties": {
+    "level": { "$ref": "common.schema.json#/$defs/cefrLevel" },
+    "theme": { "$ref": "common.schema.json#/$defs/themeId" },
+    "phases": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": { "$ref": "#/$defs/phaseEntry" }
+    }
+  },
+
+  "$defs": {
+    "phaseEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phase", "handout"],
+      "properties": {
+        "phase": { "$ref": "common.schema.json#/$defs/phaseId" },
+        "plan": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "script": {
+              "description": "Optional teacher script shown in the Plan tab when the toggle is on.",
+              "type": "string"
+            }
+          }
+        },
+        "handout": { "$ref": "#/$defs/handout" }
+      },
+      "allOf": [
+        { "if": { "properties": { "phase": { "const": 1 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "activation-prompt" } } } } } },
+        { "if": { "properties": { "phase": { "const": 2 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "comprehension-noticing" } } } } } },
+        { "if": { "properties": { "phase": { "const": 3 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "inductive-form" } } } } } },
+        { "if": { "properties": { "phase": { "const": 4 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "controlled-practice" } } } } } },
+        { "if": { "properties": { "phase": { "const": 5 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "task-card" } } } } } },
+        { "if": { "properties": { "phase": { "const": 6 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "error-correction" } } } } } },
+        { "if": { "properties": { "phase": { "const": 7 } }, "required": ["phase"] },
+          "then": { "properties": { "handout": { "properties": { "type": { "const": "homework-log" } } } } } }
+      ]
+    },
+
+    "handout": {
+      "type": "object",
+      "required": ["type"],
+      "properties": { "type": { "type": "string" } },
+      "oneOf": [
+        { "$ref": "#/$defs/activationPrompt" },
+        { "$ref": "#/$defs/comprehensionNoticing" },
+        { "$ref": "#/$defs/inductiveForm" },
+        { "$ref": "#/$defs/controlledPractice" },
+        { "$ref": "#/$defs/taskCard" },
+        { "$ref": "#/$defs/errorCorrection" },
+        { "$ref": "#/$defs/homeworkLog" }
+      ]
+    },
+
+    "item": {
+      "description": "One exercise item. `q` is student-facing; `answer` belongs in the key, not printed with the item.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["q"],
+      "properties": {
+        "q": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "type": {
+          "type": "string",
+          "enum": [
+            "open", "mc", "tf", "noticing", "inference", "matching",
+            "gap-fill", "open-cloze", "word-formation", "key-word-transformation",
+            "sentence-completion", "error-correction"
+          ]
+        },
+        "options": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" } },
+        "answer": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "description": "A multiple-choice item without options is unanswerable.",
+          "if": { "properties": { "type": { "const": "mc" } }, "required": ["type"] },
+          "then": { "required": ["options"], "properties": { "options": { "minItems": 2 } } }
+        }
+      ]
+    },
+
+    "exerciseTier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["instructions", "items"],
+      "properties": {
+        "instructions": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/item" } },
+        "extension": { "$ref": "#/$defs/item" }
+      }
+    },
+
+    "answerKey": {
+      "description": "Collapsed on screen so a shared screen does not leak it; always expanded in print, as a separated section the teacher can cut off.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "note": { "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }] },
+        "brief": { "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }, { "type": "object" }] },
+        "full": { "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }, { "type": "object" }] }
+      }
+    },
+
+    "activationPrompt": {
+      "description": "Phase 1. Tierless. Krashen's affective filter and schema activation do not scale with time.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "prompts"],
+      "properties": {
+        "type": { "const": "activation-prompt" },
+        "prompts": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" }
+        },
+        "imagePlaceholder": { "type": "boolean" }
+      }
+    },
+
+    "comprehensionNoticing": {
+      "description": "Phase 2. Three tiers. The noticing task appears in every tier — it is non-negotiable (Schmidt 1990).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "contentSuggestions", "noticingInstruction", "note", "brief", "full", "answerKey"],
+      "properties": {
+        "type": { "const": "comprehension-noticing" },
+        "contentSuggestions": {
+          "description": "The text itself is always teacher-provided; these render as an on-screen placeholder, hidden in print.",
+          "$ref": "common.schema.json#/$defs/nonEmptyStringArray"
+        },
+        "noticingInstruction": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "items"],
+          "properties": {
+            "text": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+            "items": { "type": "array", "minItems": 2, "maxItems": 3, "items": { "$ref": "#/$defs/item" } }
+          }
+        },
+        "brief": { "$ref": "#/$defs/exerciseTier" },
+        "full": { "$ref": "#/$defs/exerciseTier" },
+        "answerKey": { "$ref": "#/$defs/answerKey" }
+      }
+    },
+
+    "inductiveForm": {
+      "description": "Phase 3. Inductive, not deductive: Phase 2 supplied the input the learner forms a hypothesis from, and a rule-first format would waste that noticing (Schmidt 1990; Ellis 2005).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "note", "brief", "full", "answerKey"],
+      "properties": {
+        "type": { "const": "inductive-form" },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "tableHeaders", "rows"],
+          "properties": {
+            "text": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+            "tableHeaders": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" } },
+            "rows": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/discoveryRow" } }
+          }
+        },
+        "brief": { "$ref": "#/$defs/inductiveTier" },
+        "full": { "$ref": "#/$defs/inductiveTier" },
+        "answerKey": { "$ref": "#/$defs/answerKey" }
+      }
+    },
+
+    "discoveryRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["example"],
+      "properties": {
+        "example": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "note": { "description": "Left blank for the learner to complete.", "type": "string" }
+      }
+    },
+
+    "inductiveTier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["instructions", "tableHeaders", "rows", "ruleBlank"],
+      "properties": {
+        "instructions": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "tableHeaders": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" } },
+        "rows": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/discoveryRow" } },
+        "ruleBlank": {
+          "description": "The rule the learner completes, e.g. \"We use ___ when ___.\"",
+          "$ref": "common.schema.json#/$defs/nonEmptyString"
+        },
+        "confirmationItems": { "type": "array", "items": { "$ref": "#/$defs/item" } }
+      }
+    },
+
+    "controlledPractice": {
+      "description": "Phase 4. Three tiers. Exercise type is level-determined, not theme-determined: it reflects the learner's capacity for metalinguistic control (efll-v2-spec §7).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "exerciseType", "note", "brief", "full", "answerKey"],
+      "properties": {
+        "type": { "const": "controlled-practice" },
+        "exerciseType": {
+          "type": "string",
+          "enum": [
+            "sentence-completion-word-bank",
+            "multiple-choice-plus-gap-fill",
+            "open-cloze-plus-sentence-completion",
+            "multiple-choice-cloze-plus-open-cloze",
+            "key-word-transformation-plus-open-cloze",
+            "key-word-transformation-plus-error-correction"
+          ]
+        },
+        "note": { "$ref": "#/$defs/exerciseTier" },
+        "brief": { "$ref": "#/$defs/exerciseTier" },
+        "full": { "$ref": "#/$defs/exerciseTier" },
+        "answerKey": { "$ref": "#/$defs/answerKey" }
+      }
+    },
+
+    "taskCard": {
+      "description": "Phase 5. Tierless. Ellis's task definition requires a non-linguistic outcome, so there is no reference-note version. Sentence-frame count falls as level rises.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "scenario", "goal", "sentenceFrames"],
+      "properties": {
+        "type": { "const": "task-card" },
+        "scenario": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "goal": {
+          "description": "The non-linguistic outcome: a decision, recommendation, plan, narrative, or argument.",
+          "$ref": "common.schema.json#/$defs/nonEmptyString"
+        },
+        "sentenceFrames": {
+          "description": "A1 6–8 · A2 5–6 · B1 4–5 · B2 2–3 · C1–C2 0–1.",
+          "type": "array",
+          "maxItems": 8,
+          "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" }
+        },
+        "notesSpace": { "type": "boolean" }
+      }
+    },
+
+    "errorCorrection": {
+      "description": "Phase 6. Two parts, always both: error correction, then can-do self-assessment. Lyster & Ranta's uptake research shows feedback works best followed by explicit metacognitive processing. Can-do statements are injected at render time from the macro grid, so they are not authored here.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "note", "brief", "full", "answerKey", "selfAssessmentScale"],
+      "properties": {
+        "type": { "const": "error-correction" },
+        "note": { "$ref": "#/$defs/exerciseTier" },
+        "brief": { "$ref": "#/$defs/exerciseTier" },
+        "full": { "$ref": "#/$defs/exerciseTier" },
+        "answerKey": { "$ref": "#/$defs/answerKey" },
+        "selfAssessmentScale": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" }
+        },
+        "selfAssessmentOpenLine": { "type": "string" }
+      }
+    },
+
+    "homeworkLog": {
+      "description": "Phase 7. Tierless. Without a structured noticing task, informal input stays unconscious and drives incidental acquisition only (Schmidt 1990; Nation 2022). The log is collected at Phase 1 of the next lesson.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "contentSuggestion", "noticingTask", "logColumns", "logRows"],
+      "properties": {
+        "type": { "const": "homework-log" },
+        "contentSuggestion": {
+          "description": "Must name a platform and a specific title, episode, or text. \"Watch something in English\" is not a bridge.",
+          "$ref": "common.schema.json#/$defs/nonEmptyString"
+        },
+        "noticingTask": { "$ref": "common.schema.json#/$defs/nonEmptyString" },
+        "logColumns": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "$ref": "common.schema.json#/$defs/nonEmptyString" }
+        },
+        "logRows": { "type": "integer", "minimum": 3, "maximum": 6 },
+        "reflectionLine": { "type": "string" }
+      }
+    }
+  }
+}

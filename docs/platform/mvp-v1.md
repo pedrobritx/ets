@@ -1,3 +1,13 @@
+> **This is not the MVP.** Despite the name, this document describes a Next.js + Django +
+> PostgreSQL platform with six AI agents — a far larger build than anything currently working.
+> The actual next build is the `/compose` workspace and Student Handout in
+> [docs/framework/efll-v2-spec.md](../framework/efll-v2-spec.md). See
+> [CANON.md](../../CANON.md) **D7**.
+>
+> Its "PPP by default" lesson structure is **withdrawn**: the canonical pedagogy is the 7-phase
+> EFLL template ([CANON.md](../../CANON.md) **D1**). Read the rest as a longer-horizon sketch of
+> module boundaries and agent responsibilities, which is where its value is.
+
 # MVP v1 — AI Teacher Assistant
 
 ## Goal

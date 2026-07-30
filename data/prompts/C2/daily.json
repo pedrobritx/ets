@@ -1,0 +1,34 @@
+{
+  "level": "C2",
+  "theme": "daily",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Authenticity in food is a marketing fiction.' Defend, refute, or complicate in 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read an MFK Fisher essay or a Harper's piece on food culture. Map voice, register, and stylistic signatures."
+    },
+    {
+      "phase": 3,
+      "prompt": "Literary register: simile, metaphor, controlled fragment. When stylistic risk pays off in non-fiction."
+    },
+    {
+      "phase": 4,
+      "prompt": "Pastiche: write one 100-word paragraph in MFK Fisher's voice and one in Bourdain's. Share aloud."
+    },
+    {
+      "phase": 5,
+      "prompt": "Salon: 8-min spoken essay on a question of food, culture, and meaning. Group offers critical literary response."
+    },
+    {
+      "phase": 6,
+      "prompt": "Stylistic peer review: partners identify the strongest sentence and weakest sentence in Phase 5 output with reasoning."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one full Bourdain or Solnit essay on place and food. Identify the writer's signature voice."
+    }
+  ]
+}
