@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Introduction & Diagnostic",
+    "aka": "Introduction & Diagnostic",
+    "focus": "Surface prior knowledge, set unit goals, pre-test informally.",
+    "phaseMinutes": [
+      10,
+      15,
+      5,
+      8,
+      10,
+      7,
+      5
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 2,
+    "name": "Input Saturation",
+    "aka": "Input-Rich Discovery",
+    "focus": "Maximize comprehensible input on the theme.",
+    "phaseMinutes": [
+      5,
+      18,
+      8,
+      10,
+      10,
+      5,
+      4
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 3,
+    "name": "First Form Focus",
+    "aka": "First Form Focus",
+    "focus": "Introduce the primary grammatical target of the unit.",
+    "phaseMinutes": [
+      6,
+      10,
+      14,
+      12,
+      10,
+      5,
+      3
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 4,
+    "name": "Midpoint Consolidation",
+    "aka": "Midpoint Consolidation",
+    "focus": "Recycle and integrate input and form.",
+    "phaseMinutes": [
+      6,
+      10,
+      10,
+      10,
+      14,
+      6,
+      4
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 5,
+    "name": "Productive Stretch",
+    "aka": "Pushed Output",
+    "focus": "Push output and accuracy under communicative pressure.",
+    "phaseMinutes": [
+      5,
+      8,
+      8,
+      12,
+      18,
+      6,
+      3
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 6,
+    "name": "Second Form Focus",
+    "aka": "Form Refinement",
+    "focus": "Introduce a secondary form or expand the first.",
+    "phaseMinutes": [
+      6,
+      10,
+      12,
+      10,
+      14,
+      5,
+      3
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 7,
+    "name": "Performance Rehearsal",
+    "aka": "Productive Stretch",
+    "focus": "Prepare for the unit final task.",
+    "phaseMinutes": [
+      5,
+      8,
+      6,
+      10,
+      20,
+      7,
+      4
+    ],
+    "totalMinutes": 60
+  },
+  {
+    "id": 8,
+    "name": "Unit Task & Reflection",
+    "aka": "Synthesis & Assessment",
+    "focus": "Deliver assessable performance and self-assess.",
+    "phaseMinutes": [
+      5,
+      5,
+      4,
+      8,
+      25,
+      10,
+      3
+    ],
+    "totalMinutes": 60
+  }
+]

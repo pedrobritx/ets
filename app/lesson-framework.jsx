@@ -1,6 +1,3 @@
-# lesson-framework
-
-```jsx
 import React, { useState, useEffect } from 'react';
 import {
   ChevronDown, ChevronRight, Sparkles, Layers, Clock, Compass,
@@ -2760,5 +2757,3 @@ export default function LessonFrameworkSite() {
     </div>
   );
 }
-
-```

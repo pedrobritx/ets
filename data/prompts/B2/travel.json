@@ -1,0 +1,34 @@
+{
+  "level": "B2",
+  "theme": "travel",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Pair share: 'A place that changed how you see the world' — 2 min."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read an Atlas Obscura piece (~600 words) on an unusual destination. Identify the writer's voice and 3 vivid descriptors."
+    },
+    {
+      "phase": 3,
+      "prompt": "Adjective order and sensory description: 'a small, dusty, ochre-walled village.' When precision pays off."
+    },
+    {
+      "phase": 4,
+      "prompt": "Place-description rewriting: take 5 flat descriptions and add layered sensory adjectives. Pair compare."
+    },
+    {
+      "phase": 5,
+      "prompt": "Travel essay aloud: each learner gives a 4-min sensory-rich description of a place. Group identifies the strongest image."
+    },
+    {
+      "phase": 6,
+      "prompt": "Peer feedback on imagery: partner picks 2 strong images and 1 cliché in Phase 5 output."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one Atlas Obscura article. Identify three cultural and three sensory details. Bring next class."
+    }
+  ]
+}

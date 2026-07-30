@@ -1,0 +1,34 @@
+{
+  "level": "B2",
+  "theme": "media",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Provocation: 'Streaming has ruined attention.' 2-minute pair response."
+    },
+    {
+      "phase": 2,
+      "prompt": "Watch a 5-min Every Frame a Painting video on a director. Note 4 film-craft terms (mise-en-scène, pacing, framing)."
+    },
+    {
+      "phase": 3,
+      "prompt": "Critical vocabulary: theme, motif, arc, foil, juxtaposition, ambivalence. Definitions + examples from known films."
+    },
+    {
+      "phase": 4,
+      "prompt": "Apply-the-term card game: pairs draw a critical term + a known film. Defend a 60-sec interpretation."
+    },
+    {
+      "phase": 5,
+      "prompt": "Mini film review: 4-min spoken review of a recent film using ≥4 critical terms. Group identifies the strongest claim."
+    },
+    {
+      "phase": 6,
+      "prompt": "Peer review of claims: partner identifies the strongest argument and one place evidence was thin."
+    },
+    {
+      "phase": 7,
+      "prompt": "Watch one Severance or The Bear episode (no subs). Identify 2 thematic motifs. Bring next class."
+    }
+  ]
+}

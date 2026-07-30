@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "name": "Warm-up & Schema Activation",
+    "nominalTime": "5–8 min",
+    "purpose": "Lower the affective filter; activate prior knowledge and target-language schema; transition learners from L1-dominant cognition.",
+    "slaGrounding": "Krashen — affective filter; schema theory",
+    "activities": [
+      {
+        "name": "Personal question rotation",
+        "bestFor": "All levels",
+        "slaGrounding": "Krashen — low-anxiety input"
+      },
+      {
+        "name": "Vocabulary brainstorm on board",
+        "bestFor": "A1–B1",
+        "slaGrounding": "Nation — lexical activation"
+      },
+      {
+        "name": "\"Two truths and a lie\" (level-adapted)",
+        "bestFor": "A2+",
+        "slaGrounding": "Norton — identity work"
+      },
+      {
+        "name": "Image / meme prompt: \"What's happening here?\"",
+        "bestFor": "A2+",
+        "slaGrounding": "Schema activation"
+      },
+      {
+        "name": "30-second free recall of last lesson",
+        "bestFor": "All",
+        "slaGrounding": "Spaced retrieval (Schmitt)"
+      },
+      {
+        "name": "Quick poll on unit theme",
+        "bestFor": "All",
+        "slaGrounding": "Engagement (Schmitt)"
+      },
+      {
+        "name": "\"What did you notice in [recommended content]?\"",
+        "bestFor": "B1+",
+        "slaGrounding": "Schmidt's noticing + informal-input bridge"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Input & Noticing",
+    "nominalTime": "10–12 min",
+    "purpose": "Provide comprehensible input at i+1; engineer noticing of target features.",
+    "slaGrounding": "Krashen — comprehensible input; Schmidt — noticing",
+    "activities": [
+      {
+        "name": "Authentic video clip (3–5 min, with strategic pausing)",
+        "bestFor": "A2+",
+        "slaGrounding": "Krashen — comprehensible input"
+      },
+      {
+        "name": "Reading text with input enhancement (bolded targets)",
+        "bestFor": "A2+",
+        "slaGrounding": "Schmidt — typographic noticing"
+      },
+      {
+        "name": "Listening jigsaw (different segments per learner)",
+        "bestFor": "B1+",
+        "slaGrounding": "Long — interaction + input"
+      },
+      {
+        "name": "Story-based input (TPRS-style narrative)",
+        "bestFor": "A1–B1",
+        "slaGrounding": "Krashen — story listening"
+      },
+      {
+        "name": "Podcast snippet with transcript",
+        "bestFor": "B1+",
+        "slaGrounding": "Multimodal input"
+      },
+      {
+        "name": "Teacher narrative with target structures recycled",
+        "bestFor": "All",
+        "slaGrounding": "Krashen — modified input"
+      },
+      {
+        "name": "Dictogloss (listen, reconstruct in pairs)",
+        "bestFor": "B1+",
+        "slaGrounding": "Swain — noticing + output"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Focus on Form",
+    "nominalTime": "8–10 min",
+    "purpose": "Language-focused learning (Nation strand 3); explicit attention to a target feature noticed in Phase 2.",
+    "slaGrounding": "Ellis — explicit instruction; Lantolf — concept-based",
+    "activities": [
+      {
+        "name": "Inductive rule discovery: \"What's the pattern?\"",
+        "bestFor": "A2+",
+        "slaGrounding": "Ellis — explicit instruction"
+      },
+      {
+        "name": "Direct mini-lesson with examples",
+        "bestFor": "A1, complex forms",
+        "slaGrounding": "Norris & Ortega — explicit is fine"
+      },
+      {
+        "name": "Concept-based instruction (underlying logic before form)",
+        "bestFor": "B1+",
+        "slaGrounding": "Lantolf — SCT"
+      },
+      {
+        "name": "Contrastive analysis with L1 (translanguaging)",
+        "bestFor": "All",
+        "slaGrounding": "García & Wei — L1 as resource"
+      },
+      {
+        "name": "Error correction collective: anonymized errors on board",
+        "bestFor": "B1+",
+        "slaGrounding": "Lyster & Ranta — prompts"
+      },
+      {
+        "name": "Metalinguistic discussion in L1 or L2",
+        "bestFor": "All",
+        "slaGrounding": "Swain — metatalk"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Controlled Practice",
+    "nominalTime": "8–10 min",
+    "purpose": "Safe hypothesis testing; build accuracy and fluency in the target feature.",
+    "slaGrounding": "Swain — hypothesis testing; DeKeyser — automatization",
+    "activities": [
+      {
+        "name": "Gap-fill / sentence transformation",
+        "bestFor": "A1–B1",
+        "slaGrounding": "Form-focused practice"
+      },
+      {
+        "name": "Sentence-builder dominoes",
+        "bestFor": "A1–B1",
+        "slaGrounding": "Engagement (Schmitt)"
+      },
+      {
+        "name": "Drill chains (chained questions around the circle)",
+        "bestFor": "A1–A2",
+        "slaGrounding": "Automatization (DeKeyser)"
+      },
+      {
+        "name": "Mingle activity (find someone who…)",
+        "bestFor": "A2+",
+        "slaGrounding": "Output + interaction"
+      },
+      {
+        "name": "Information gap (two-way)",
+        "bestFor": "A2+",
+        "slaGrounding": "Long — negotiation of meaning"
+      },
+      {
+        "name": "Picture description with target structure",
+        "bestFor": "A2+",
+        "slaGrounding": "Pushed output (Swain)"
+      },
+      {
+        "name": "Sentence transformation against time",
+        "bestFor": "B1+",
+        "slaGrounding": "Fluency development"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Communicative Task",
+    "nominalTime": "12–15 min",
+    "purpose": "Genuine task with non-linguistic outcome (Ellis 2003); learners use language as a means to an end.",
+    "slaGrounding": "Ellis — TBLT; Long — interaction",
+    "activities": [
+      {
+        "name": "Decision-making task (rank, choose, plan)",
+        "bestFor": "A2+",
+        "slaGrounding": "Ellis — task with outcome"
+      },
+      {
+        "name": "Problem-solving task (escape room, mystery)",
+        "bestFor": "B1+",
+        "slaGrounding": "TBLT"
+      },
+      {
+        "name": "Role-play with non-linguistic goal",
+        "bestFor": "B1+",
+        "slaGrounding": "Ellis — real-world task"
+      },
+      {
+        "name": "Opinion gap with required consensus",
+        "bestFor": "B1+",
+        "slaGrounding": "Long — interaction"
+      },
+      {
+        "name": "Project micro-task (design, propose, present)",
+        "bestFor": "B1+",
+        "slaGrounding": "TBLT — extended task"
+      },
+      {
+        "name": "Mini-presentation with Q&A",
+        "bestFor": "B1+",
+        "slaGrounding": "Output + interaction"
+      },
+      {
+        "name": "Debate (structured)",
+        "bestFor": "B2+",
+        "slaGrounding": "Argumentation, register"
+      },
+      {
+        "name": "Collaborative writing (Google Docs live)",
+        "bestFor": "B1+",
+        "slaGrounding": "Swain — collaborative dialogue"
+      },
+      {
+        "name": "Storytelling with prompts",
+        "bestFor": "A2+",
+        "slaGrounding": "Narrative output"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Feedback & Reflection",
+    "nominalTime": "5–7 min",
+    "purpose": "Graduated corrective feedback; metacognitive reflection on learning.",
+    "slaGrounding": "Lyster & Ranta — uptake; Aljaafreh & Lantolf — ZPD-calibrated",
+    "activities": [
+      {
+        "name": "Reformulation gallery: anonymized errors corrected collectively",
+        "bestFor": "A2+",
+        "slaGrounding": "Lyster & Ranta — prompts"
+      },
+      {
+        "name": "Self-correction with recorded output",
+        "bestFor": "B1+",
+        "slaGrounding": "Swain — noticing gaps"
+      },
+      {
+        "name": "Peer feedback with rubric",
+        "bestFor": "B1+",
+        "slaGrounding": "Sociocultural — peer mediation"
+      },
+      {
+        "name": "Graduated CF in real time (summarized here)",
+        "bestFor": "All",
+        "slaGrounding": "Aljaafreh & Lantolf — ZPD"
+      },
+      {
+        "name": "Exit ticket: \"One thing I learned / one I'm unsure about\"",
+        "bestFor": "All",
+        "slaGrounding": "Metacognition"
+      },
+      {
+        "name": "Recast log (track high-frequency errors weekly)",
+        "bestFor": "All",
+        "slaGrounding": "Lyster & Ranta — longitudinal"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Informal-Input Bridge",
+    "nominalTime": "3–5 min",
+    "purpose": "Curricular handoff to informal digital input — the thesis-aligned move that distinguishes this template from generic CLT.",
+    "slaGrounding": "Schmidt + Nation (strand 1) + Norton (investment)",
+    "activities": [
+      {
+        "name": "\"This week, watch / listen / read X\" with a specific noticing task",
+        "bestFor": "All",
+        "slaGrounding": "Schmidt + Nation strand 1"
+      },
+      {
+        "name": "Vocabulary scavenger hunt in recommended content",
+        "bestFor": "A2+",
+        "slaGrounding": "Schmitt — engagement"
+      },
+      {
+        "name": "Series club: one episode per week, brief in-class discussion",
+        "bestFor": "B1+",
+        "slaGrounding": "Extensive viewing (Krashen)"
+      },
+      {
+        "name": "Podcast journal: short reflection on one episode",
+        "bestFor": "B2+",
+        "slaGrounding": "Strand 1 + strand 2"
+      },
+      {
+        "name": "Lyric analysis assignment with a specific song",
+        "bestFor": "A2+",
+        "slaGrounding": "Affective + lexical"
+      },
+      {
+        "name": "\"Find an example of [target form] in real content\"",
+        "bestFor": "B1+",
+        "slaGrounding": "Noticing in the wild"
+      },
+      {
+        "name": "Recommend-back: learner suggests content to teacher",
+        "bestFor": "B1+",
+        "slaGrounding": "Norton — investment, agency"
+      }
+    ]
+  }
+]

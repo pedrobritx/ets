@@ -1,0 +1,74 @@
+[
+  {
+    "id": "A1",
+    "name": "Breakthrough",
+    "description": "Basic survival language",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 18,
+      "meaningFocusedOutput": 12,
+      "languageFocusedLearning": 18,
+      "fluencyDevelopment": 12
+    }
+  },
+  {
+    "id": "A2",
+    "name": "Waystage",
+    "description": "Connected everyday language",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 18,
+      "meaningFocusedOutput": 15,
+      "languageFocusedLearning": 15,
+      "fluencyDevelopment": 12
+    }
+  },
+  {
+    "id": "B1",
+    "name": "Threshold",
+    "description": "Independent user emerging",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 18,
+      "meaningFocusedOutput": 18,
+      "languageFocusedLearning": 12,
+      "fluencyDevelopment": 12
+    }
+  },
+  {
+    "id": "B2",
+    "name": "Vantage",
+    "description": "Effective independent use",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 18,
+      "meaningFocusedOutput": 18,
+      "languageFocusedLearning": 10,
+      "fluencyDevelopment": 14
+    }
+  },
+  {
+    "id": "C1",
+    "name": "Nuance",
+    "description": "Proficient, near-native",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 20,
+      "meaningFocusedOutput": 18,
+      "languageFocusedLearning": 8,
+      "fluencyDevelopment": 14
+    }
+  },
+  {
+    "id": "C2",
+    "name": "Mastery",
+    "description": "Full command, refinement",
+    "blockHours": 60,
+    "strandHours": {
+      "meaningFocusedInput": 22,
+      "meaningFocusedOutput": 20,
+      "languageFocusedLearning": 4,
+      "fluencyDevelopment": 14
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "level": "B1",
+  "theme": "travel",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Quick prompt: 'Best travel mistake you ever made?' 90-second pair share."
+    },
+    {
+      "phase": 2,
+      "prompt": "Watch an Anthony Bourdain Parts Unknown segment (5 min) on a place. Note 4 phrases describing cultural context."
+    },
+    {
+      "phase": 3,
+      "prompt": "Modal verbs for advice / recommendation: 'You should try,' 'You must visit,' 'You'd better avoid,' 'You could also.'"
+    },
+    {
+      "phase": 4,
+      "prompt": "Recommendation cards: pairs draw a destination card and give 5 recommendations using different modals."
+    },
+    {
+      "phase": 5,
+      "prompt": "Travel-blogger pitch: each learner pitches a 4-min destination guide to a partner-as-editor. Editor pushes back."
+    },
+    {
+      "phase": 6,
+      "prompt": "Recording review: each learner notes one moment they used a strong recommendation modal well."
+    },
+    {
+      "phase": 7,
+      "prompt": "Listen to one travel podcast episode (20 min). Identify 5 cultural details mentioned. Bring next class."
+    }
+  ]
+}

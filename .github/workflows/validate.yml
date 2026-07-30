@@ -1,0 +1,35 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Validate data against schemas
+        run: npm run validate
+
+      - name: Check internal documentation links
+        run: npm run check-links
+
+      - name: Confirm extraction is reproducible
+        # data/ is generated from app/lesson-framework.jsx and docs/programme/. Re-running the
+        # extractors must not change anything: a diff here means data/ was hand-edited and has
+        # drifted from its sources, or a source changed without the data being regenerated.
+        run: |
+          npm run extract
+          if ! git diff --exit-code -- data/; then
+            echo "::error::data/ is out of sync with its sources. Run 'npm run extract' and commit the result."
+            exit 1
+          fi

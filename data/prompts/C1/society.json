@@ -1,0 +1,34 @@
+{
+  "level": "C1",
+  "theme": "society",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Quote response: 'A society is what its laws fail to prevent.' 2-minute pair response."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read a 1500-word Atlantic essay on policy or society. Map argument and identify rhetorical strategies."
+    },
+    {
+      "phase": 3,
+      "prompt": "Concession-counter structures: 'While X, nonetheless Y.' 'For all the merits of X, Y remains.' Hedged disagreement."
+    },
+    {
+      "phase": 4,
+      "prompt": "Concession drill: take 5 strong claims and add appropriate concession + counter. Pair compare register."
+    },
+    {
+      "phase": 5,
+      "prompt": "Policy briefing: 4-min argued briefing on a Brazilian or global policy. Group offers critical questions."
+    },
+    {
+      "phase": 6,
+      "prompt": "Argument peer review: partner identifies one logical gap and one place hedging served the argument."
+    },
+    {
+      "phase": 7,
+      "prompt": "Read one Ezra Klein newsletter. Identify three rhetorical moves the writer uses."
+    }
+  ]
+}

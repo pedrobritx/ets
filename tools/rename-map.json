@@ -1,0 +1,452 @@
+{
+  "3adb147ee880807fae85c568e2f71516": {
+    "from": "lesson-framework 3adb147ee880807fae85c568e2f71516.md",
+    "to": "app/lesson-framework.jsx",
+    "title": "lesson-framework"
+  },
+  "3adb147ee88080c7913df02c52a580c2": {
+    "from": "efll-framework-v2-spec 3adb147ee88080c7913df02c52a580c2.md",
+    "to": "docs/framework/efll-v2-spec.md",
+    "title": "efll-framework-v2-spec"
+  },
+  "3adb147ee88080b0b8a4ecd3c7e9efda": {
+    "from": "Assessment Item Bank 3adb147ee88080b0b8a4ecd3c7e9efda.md",
+    "to": "docs/notes/assessment-item-bank.md",
+    "title": "Assessment Item Bank"
+  },
+  "3adb147ee88080f19de8f1e1a208af82": {
+    "from": "CEFR Knowledge Graph 3adb147ee88080f19de8f1e1a208af82.md",
+    "to": "docs/notes/cefr-knowledge-graph.md",
+    "title": "CEFR Knowledge Graph"
+  },
+  "3adb147ee880804ab96bedfcd18c1bc9": {
+    "from": "Corpus of Real Lessons 3adb147ee880804ab96bedfcd18c1bc9.md",
+    "to": "docs/notes/corpus-of-real-lessons.md",
+    "title": "Corpus of Real Lessons"
+  },
+  "3adb147ee88080428037faca0b5cc5c7": {
+    "from": "Error Corpus 3adb147ee88080428037faca0b5cc5c7.md",
+    "to": "docs/notes/error-corpus.md",
+    "title": "Error Corpus"
+  },
+  "3adb147ee880806bb1a6e5e6416e975b": {
+    "from": "Evidence Base 3adb147ee880806bb1a6e5e6416e975b.md",
+    "to": "docs/notes/evidence-base.md",
+    "title": "Evidence Base"
+  },
+  "3adb147ee88080acb1adda42333bb7c9": {
+    "from": "Grammar Ontology 3adb147ee88080acb1adda42333bb7c9.md",
+    "to": "docs/notes/grammar-ontology.md",
+    "title": "Grammar Ontology"
+  },
+  "3acb147ee880802681c6d8e6289bb567": {
+    "from": "Project Source Artifact 3acb147ee880802681c6d8e6289bb567.md",
+    "to": "docs/notes/misfiled-bsdl-runtime-vision.md",
+    "title": "Project Source Artifact"
+  },
+  "3acb147ee88080158551d0673fb8d7ec": {
+    "from": "English Teaching System 3acb147ee88080158551d0673fb8d7ec.md",
+    "to": "docs/notes/original-notion-index.md",
+    "title": "English Teaching System"
+  },
+  "3adb147ee88080caadeafbc0e992f9a6": {
+    "from": "Rich Resource Metadata 3adb147ee88080caadeafbc0e992f9a6.md",
+    "to": "docs/notes/rich-resource-metadata.md",
+    "title": "Rich Resource Metadata"
+  },
+  "3adb147ee880800cb0eae03c2162b017": {
+    "from": "Student Model Dynamics 3adb147ee880800cb0eae03c2162b017.md",
+    "to": "docs/notes/student-model-dynamics.md",
+    "title": "Student Model Dynamics"
+  },
+  "3adb147ee88080b7b13bfd522f853794": {
+    "from": "Teaching Decision Engine 3adb147ee88080b7b13bfd522f853794.md",
+    "to": "docs/notes/teaching-decision-engine.md",
+    "title": "Teaching Decision Engine"
+  },
+  "3adb147ee88080cd9e63d3a4d7ecfe88": {
+    "from": "Teaching Knowledge Base 3adb147ee88080cd9e63d3a4d7ecfe88.md",
+    "to": "docs/notes/teaching-knowledge-base.md",
+    "title": "Teaching Knowledge Base"
+  },
+  "3adb147ee880800d9370c60c62d599a1": {
+    "from": "Teaching Strategy Library 3adb147ee880800d9370c60c62d599a1.md",
+    "to": "docs/notes/teaching-strategy-library.md",
+    "title": "Teaching Strategy Library"
+  },
+  "3adb147ee880804f98b9e5b81882d586": {
+    "from": "Vocabulary Ontology 3adb147ee880804f98b9e5b81882d586.md",
+    "to": "docs/notes/vocabulary-ontology.md",
+    "title": "Vocabulary Ontology"
+  },
+  "3acb147ee88080be9424e7748bf58b03": {
+    "from": "Activity Library Specification (ALS) 3acb147ee88080be9424e7748bf58b03.md",
+    "to": "docs/platform/activity-library.md",
+    "title": "Activity Library Specification (ALS)"
+  },
+  "3acb147ee880805880e9def58e1b7d86": {
+    "from": "AI Prompt Library Specification (APL) 3acb147ee880805880e9def58e1b7d86.md",
+    "to": "docs/platform/ai-prompt-library.md",
+    "title": "AI Prompt Library Specification (APL)"
+  },
+  "3acb147ee8808087adb7d8ed86837dc8": {
+    "from": "Architecture 3acb147ee8808087adb7d8ed86837dc8.md",
+    "to": "docs/platform/architecture.md",
+    "title": "Architecture"
+  },
+  "3acb147ee88080e4a9eaf5a0e9facb1a": {
+    "from": "Assessment Schema Specification (ASS) 3acb147ee88080e4a9eaf5a0e9facb1a.md",
+    "to": "docs/platform/assessment-schema.md",
+    "title": "Assessment Schema Specification (ASS)"
+  },
+  "3acb147ee88080479173c3b930fd5464": {
+    "from": "Automation 3acb147ee88080479173c3b930fd5464.md",
+    "to": "docs/platform/automation.md",
+    "title": "Automation"
+  },
+  "3acb147ee880806d8e26fb26c283ef02": {
+    "from": "Educational Domain Model (EDM) 3acb147ee880806d8e26fb26c283ef02.md",
+    "to": "docs/platform/educational-domain-model.md",
+    "title": "Educational Domain Model (EDM)"
+  },
+  "3acb147ee88080c988c4cdfbaa3ccb76": {
+    "from": "Evaluation & Benchmark Suite Specification (EBS) 3acb147ee88080c988c4cdfbaa3ccb76.md",
+    "to": "docs/platform/evaluation-benchmark-suite.md",
+    "title": "Evaluation & Benchmark Suite Specification (EBS)"
+  },
+  "3acb147ee880805aa378edd888f3db9e": {
+    "from": "Knowledge Base 3acb147ee880805aa378edd888f3db9e.md",
+    "to": "docs/platform/knowledge-base.md",
+    "title": "Knowledge Base"
+  },
+  "3acb147ee880809392bec3df72cd8fef": {
+    "from": "Knowledge Graph Specification (KGS) 3acb147ee880809392bec3df72cd8fef.md",
+    "to": "docs/platform/knowledge-graph.md",
+    "title": "Knowledge Graph Specification (KGS)"
+  },
+  "3acb147ee8808058b694e2cffc5b13ca": {
+    "from": "MVP v1 — AI Teacher Assistant 3acb147ee8808058b694e2cffc5b13ca.md",
+    "to": "docs/platform/mvp-v1.md",
+    "title": "MVP v1 — AI Teacher Assistant"
+  },
+  "3acb147ee88080e29d51f0a81bc8d1c3": {
+    "from": "Pedagogical Pattern Library (PPL) Specification 3acb147ee88080e29d51f0a81bc8d1c3.md",
+    "to": "docs/platform/pedagogical-pattern-library.md",
+    "title": "Pedagogical Pattern Library (PPL) Specification"
+  },
+  "3acb147ee8808052be35c1a4bb5f4daa": {
+    "from": "Renderer Specifications 3acb147ee8808052be35c1a4bb5f4daa.md",
+    "to": "docs/platform/renderers.md",
+    "title": "Renderer Specifications"
+  },
+  "3acb147ee880805ba5dace1f4f2f5229": {
+    "from": "Resource Catalog Specification (RCS) 3acb147ee880805ba5dace1f4f2f5229.md",
+    "to": "docs/platform/resource-catalog.md",
+    "title": "Resource Catalog Specification (RCS)"
+  },
+  "3acb147ee88080748e61e642187f1c15": {
+    "from": "Roadmap 3acb147ee88080748e61e642187f1c15.md",
+    "to": "docs/platform/roadmap.md",
+    "title": "Roadmap"
+  },
+  "3acb147ee8808064b0bfcc75b545641e": {
+    "from": "Student Competency Model (SCM) Specification 3acb147ee8808064b0bfcc75b545641e.md",
+    "to": "docs/platform/student-competency-model.md",
+    "title": "Student Competency Model (SCM) Specification"
+  },
+  "3acb147ee88080f3a6e7f24dc93f08c0": {
+    "from": "Canonical Lesson Model (CLM) 3acb147ee88080f3a6e7f24dc93f08c0.md",
+    "to": "docs/platform/superseded/clm-philosophy.md",
+    "title": "Canonical Lesson Model (CLM)"
+  },
+  "3acb147ee88080a38d09c0e2d2ab1bd1": {
+    "from": "Canonical Lesson Model Specification 3acb147ee88080a38d09c0e2d2ab1bd1.md",
+    "to": "docs/platform/superseded/clm-specification.md",
+    "title": "Canonical Lesson Model Specification"
+  },
+  "363b147ee8808074a40af645d348a362": {
+    "from": "Appendix B — Assessment timeline 363b147ee8808074a40af645d348a362.md",
+    "to": "docs/programme/appendices/assessment-timeline.md",
+    "title": "Appendix B — Assessment timeline"
+  },
+  "363b147ee8808080a14cf9bf487b18e4": {
+    "from": "Appendix A — L1 transfer curriculum map 363b147ee8808080a14cf9bf487b18e4.md",
+    "to": "docs/programme/appendices/l1-transfer.md",
+    "title": "Appendix A — L1 transfer curriculum map"
+  },
+  "363b147ee88080328640fc480cd772b2": {
+    "from": "Appendix C — Vocabulary band progression 363b147ee88080328640fc480cd772b2.md",
+    "to": "docs/programme/appendices/vocabulary-bands.md",
+    "title": "Appendix C — Vocabulary band progression"
+  },
+  "363b147ee88080febea4dce4d8101dc9": {
+    "from": "Bridge term — Cambridge B2 First 363b147ee88080febea4dce4d8101dc9.md",
+    "to": "docs/programme/bridge-b2-first.md",
+    "title": "Bridge term — Cambridge B2 First"
+  },
+  "363b147ee880801ab042dfa55f370c1a": {
+    "from": "Bridge term — Cambridge C1 Advanced 363b147ee880801ab042dfa55f370c1a.md",
+    "to": "docs/programme/bridge-c1-advanced.md",
+    "title": "Bridge term — Cambridge C1 Advanced"
+  },
+  "363b147ee880804db9b1f34bb8d5fb50": {
+    "from": "Course Syllabus 363b147ee880804db9b1f34bb8d5fb50.md",
+    "to": "docs/programme/syllabus.md",
+    "title": "Course Syllabus"
+  },
+  "363b147ee880802bbd03f360a22751e8": {
+    "from": "Unit 1 — Self and Routine (Identity & Belonging) 363b147ee880802bbd03f360a22751e8.md",
+    "to": "docs/programme/units/unit-01-self-and-routine.md",
+    "title": "Unit 1 — Self and Routine (Identity & Belonging)"
+  },
+  "363b147ee880804eab96dbd08b3d7065": {
+    "from": "Unit 2 — My City, My Day (Daily Life & Routines) 363b147ee880804eab96dbd08b3d7065.md",
+    "to": "docs/programme/units/unit-02-my-city-my-day.md",
+    "title": "Unit 2 — My City, My Day (Daily Life & Routines)"
+  },
+  "363b147ee8808093926ec36abade1b85": {
+    "from": "Unit 3 — Where I'm From (Travel & Place) 363b147ee8808093926ec36abade1b85.md",
+    "to": "docs/programme/units/unit-03-where-im-from.md",
+    "title": "Unit 3 — Where I'm From (Travel & Place)"
+  },
+  "363b147ee880803084abefa78375b45b": {
+    "from": "Unit 4 — Last Week (Daily Life & Routines, 2nd app 363b147ee880803084abefa78375b45b.md",
+    "to": "docs/programme/units/unit-04-last-week.md",
+    "title": "Unit 4 — Last Week (Daily Life & Routines, 2nd app"
+  },
+  "363b147ee8808027a8b7c42e63757363": {
+    "from": "Unit 5 — People I Know (Identity & Belonging, 2nd) 363b147ee8808027a8b7c42e63757363.md",
+    "to": "docs/programme/units/unit-05-people-i-know.md",
+    "title": "Unit 5 — People I Know (Identity & Belonging, 2nd)"
+  },
+  "363b147ee88080649892fa266c444ad1": {
+    "from": "Unit 6 — What I Do (Work & Study, 1st) 363b147ee88080649892fa266c444ad1.md",
+    "to": "docs/programme/units/unit-06-what-i-do.md",
+    "title": "Unit 6 — What I Do (Work & Study, 1st)"
+  },
+  "363b147ee880807da9a4c73a25b0179b": {
+    "from": "Unit 7 — Plans (Travel & Place, 2nd) 363b147ee880807da9a4c73a25b0179b.md",
+    "to": "docs/programme/units/unit-07-plans.md",
+    "title": "Unit 7 — Plans (Travel & Place, 2nd)"
+  },
+  "363b147ee880804b80ebd8b8dd5aba6a": {
+    "from": "Unit 8 — Stories I Love (Media & Story, 1st) 363b147ee880804b80ebd8b8dd5aba6a.md",
+    "to": "docs/programme/units/unit-08-stories-i-love.md",
+    "title": "Unit 8 — Stories I Love (Media & Story, 1st)"
+  },
+  "363b147ee88080aebbddc82275806d28": {
+    "from": "Unit 9 — Choices (Society & Ideas, 1st) 363b147ee88080aebbddc82275806d28.md",
+    "to": "docs/programme/units/unit-09-choices.md",
+    "title": "Unit 9 — Choices (Society & Ideas, 1st)"
+  },
+  "363b147ee8808090a140ed3d3f4f105e": {
+    "from": "Unit 10 — Workplaces (Work & Study, 2nd) 363b147ee8808090a140ed3d3f4f105e.md",
+    "to": "docs/programme/units/unit-10-workplaces.md",
+    "title": "Unit 10 — Workplaces (Work & Study, 2nd)"
+  },
+  "363b147ee88080e2a78de0c6f7060e15": {
+    "from": "Unit 11 — Memories (Media & Story, 2nd) 363b147ee88080e2a78de0c6f7060e15.md",
+    "to": "docs/programme/units/unit-11-memories.md",
+    "title": "Unit 11 — Memories (Media & Story, 2nd)"
+  },
+  "363b147ee8808031b74cd367864f1a62": {
+    "from": "Unit 12 — Looking Forward (Society & Ideas, 2nd) 363b147ee8808031b74cd367864f1a62.md",
+    "to": "docs/programme/units/unit-12-looking-forward.md",
+    "title": "Unit 12 — Looking Forward (Society & Ideas, 2nd)"
+  },
+  "363b147ee880802fa2eded9bf3bb2d24": {
+    "from": "Unit 13 — Who I'm Becoming (Identity & Belonging,  363b147ee880802fa2eded9bf3bb2d24.md",
+    "to": "docs/programme/units/unit-13-who-im-becoming.md",
+    "title": "Unit 13 — Who I'm Becoming (Identity & Belonging, "
+  },
+  "363b147ee8808059bdeee64dd28eddca": {
+    "from": "Unit 14 — What Happened (Media & Story, 1st at B1) 363b147ee8808059bdeee64dd28eddca.md",
+    "to": "docs/programme/units/unit-14-what-happened.md",
+    "title": "Unit 14 — What Happened (Media & Story, 1st at B1)"
+  },
+  "363b147ee88080a7a424ea5ce475a44e": {
+    "from": "Unit 15 — Travel Stories (Travel & Place, 1st at B 363b147ee88080a7a424ea5ce475a44e.md",
+    "to": "docs/programme/units/unit-15-travel-stories.md",
+    "title": "Unit 15 — Travel Stories (Travel & Place, 1st at B"
+  },
+  "363b147ee88080199062d990599274fa": {
+    "from": "Unit 16 — Daily Negotiations (Daily Life & Routine 363b147ee88080199062d990599274fa.md",
+    "to": "docs/programme/units/unit-16-daily-negotiations.md",
+    "title": "Unit 16 — Daily Negotiations (Daily Life & Routine"
+  },
+  "363b147ee88080b084a2dcdc35df6287": {
+    "from": "Unit 17 — What If (Society & Ideas, 1st at B1) 363b147ee88080b084a2dcdc35df6287.md",
+    "to": "docs/programme/units/unit-17-what-if.md",
+    "title": "Unit 17 — What If (Society & Ideas, 1st at B1)"
+  },
+  "363b147ee880800482d0f444e8c15da1": {
+    "from": "Unit 18 — Work Worlds (Work & Study, 1st at B1) 363b147ee880800482d0f444e8c15da1.md",
+    "to": "docs/programme/units/unit-18-work-worlds.md",
+    "title": "Unit 18 — Work Worlds (Work & Study, 1st at B1)"
+  },
+  "363b147ee88080c58daadb391db65a75": {
+    "from": "Unit 19 — Voices and Opinions (Media & Story, 2nd  363b147ee88080c58daadb391db65a75.md",
+    "to": "docs/programme/units/unit-19-voices-and-opinions.md",
+    "title": "Unit 19 — Voices and Opinions (Media & Story, 2nd "
+  },
+  "363b147ee88080049d54de077c80fd5c": {
+    "from": "Unit 20 — Decisions (Daily Life & Routines, 2nd at 363b147ee88080049d54de077c80fd5c.md",
+    "to": "docs/programme/units/unit-20-decisions.md",
+    "title": "Unit 20 — Decisions (Daily Life & Routines, 2nd at"
+  },
+  "363b147ee8808021a64deec5b3ef673e": {
+    "from": "Unit 21 — My Identity, Multiplied (Identity & Belo 363b147ee8808021a64deec5b3ef673e.md",
+    "to": "docs/programme/units/unit-21-my-identity-multiplied.md",
+    "title": "Unit 21 — My Identity, Multiplied (Identity & Belo"
+  },
+  "363b147ee8808000a033d335d694da1f": {
+    "from": "Unit 22 — The Way Things Work (Work & Study, 2nd a 363b147ee8808000a033d335d694da1f.md",
+    "to": "docs/programme/units/unit-22-the-way-things-work.md",
+    "title": "Unit 22 — The Way Things Work (Work & Study, 2nd a"
+  },
+  "363b147ee88080869177cb96232b406a": {
+    "from": "Unit 23 — Places That Shape Us (Travel & Place, 2n 363b147ee88080869177cb96232b406a.md",
+    "to": "docs/programme/units/unit-23-places-that-shape-us.md",
+    "title": "Unit 23 — Places That Shape Us (Travel & Place, 2n"
+  },
+  "363b147ee880803d8ef4c48b515f59f9": {
+    "from": "Unit 24 — Looking Back, Looking Forward (Society & 363b147ee880803d8ef4c48b515f59f9.md",
+    "to": "docs/programme/units/unit-24-looking-back-looking-forward.md",
+    "title": "Unit 24 — Looking Back, Looking Forward (Society &"
+  },
+  "363b147ee88080f49ea6fec3b50951ec": {
+    "from": "Unit 25 — The Self in Context (Identity & Belongin 363b147ee88080f49ea6fec3b50951ec.md",
+    "to": "docs/programme/units/unit-25-the-self-in-context.md",
+    "title": "Unit 25 — The Self in Context (Identity & Belongin"
+  },
+  "363b147ee8808010a40efc74409c49a7": {
+    "from": "Unit 26 — The News I Read (Media & Story, 1st at B 363b147ee8808010a40efc74409c49a7.md",
+    "to": "docs/programme/units/unit-26-the-news-i-read.md",
+    "title": "Unit 26 — The News I Read (Media & Story, 1st at B"
+  },
+  "363b147ee880808ab301c1d9f57d96af": {
+    "from": "Unit 27 — Mobility and Migration (Travel & Place,  363b147ee880808ab301c1d9f57d96af.md",
+    "to": "docs/programme/units/unit-27-mobility-and-migration.md",
+    "title": "Unit 27 — Mobility and Migration (Travel & Place, "
+  },
+  "363b147ee88080719653f25f3dd6123c": {
+    "from": "Unit 28 — Workplace Realities (Work & Study, 1st a 363b147ee88080719653f25f3dd6123c.md",
+    "to": "docs/programme/units/unit-28-workplace-realities.md",
+    "title": "Unit 28 — Workplace Realities (Work & Study, 1st a"
+  },
+  "363b147ee880805c83b8d4d6abc6bbe3": {
+    "from": "Unit 29 — Arguments and Counter-Arguments (Society 363b147ee880805c83b8d4d6abc6bbe3.md",
+    "to": "docs/programme/units/unit-29-arguments-and-counter-arguments.md",
+    "title": "Unit 29 — Arguments and Counter-Arguments (Society"
+  },
+  "363b147ee88080728e02edd9765986ab": {
+    "from": "Unit 30 — Routines, Habits, Patterns (Daily Life & 363b147ee88080728e02edd9765986ab.md",
+    "to": "docs/programme/units/unit-30-routines-habits-patterns.md",
+    "title": "Unit 30 — Routines, Habits, Patterns (Daily Life &"
+  },
+  "363b147ee880809fb847fba01c7c1b48": {
+    "from": "Unit 31 — Imagining Otherwise (Media & Story, 2nd  363b147ee880809fb847fba01c7c1b48.md",
+    "to": "docs/programme/units/unit-31-imagining-otherwise.md",
+    "title": "Unit 31 — Imagining Otherwise (Media & Story, 2nd "
+  },
+  "363b147ee880803c9efdc6cb82339e58": {
+    "from": "Unit 32 — Careers in Flux (Work & Study, 2nd at B2 363b147ee880803c9efdc6cb82339e58.md",
+    "to": "docs/programme/units/unit-32-careers-in-flux.md",
+    "title": "Unit 32 — Careers in Flux (Work & Study, 2nd at B2"
+  },
+  "363b147ee880800a840ec95a55b4c9ca": {
+    "from": "Unit 33 — The Environments We Inhabit (Travel & Pl 363b147ee880800a840ec95a55b4c9ca.md",
+    "to": "docs/programme/units/unit-33-the-environments-we-inhabit.md",
+    "title": "Unit 33 — The Environments We Inhabit (Travel & Pl"
+  },
+  "363b147ee8808091bbbafc35a37fff80": {
+    "from": "Unit 34 — Identity Under Pressure (Identity & Belo 363b147ee8808091bbbafc35a37fff80.md",
+    "to": "docs/programme/units/unit-34-identity-under-pressure.md",
+    "title": "Unit 34 — Identity Under Pressure (Identity & Belo"
+  },
+  "363b147ee88080b5a825deeb5fd96939": {
+    "from": "Unit 35 — Mediated Lives (Media & Story, 2nd appea 363b147ee88080b5a825deeb5fd96939.md",
+    "to": "docs/programme/units/unit-35-mediated-lives.md",
+    "title": "Unit 35 — Mediated Lives (Media & Story, 2nd appea"
+  },
+  "363b147ee880805f8dcdee245f96debd": {
+    "from": "Unit 36 — The Future We Build (Society & Ideas, 2n 363b147ee880805f8dcdee245f96debd.md",
+    "to": "docs/programme/units/unit-36-the-future-we-build.md",
+    "title": "Unit 36 — The Future We Build (Society & Ideas, 2n"
+  },
+  "363b147ee8808038addbdc83b8c12d86": {
+    "from": "Unit 37 — Voice and Register (Identity & Belonging 363b147ee8808038addbdc83b8c12d86.md",
+    "to": "docs/programme/units/unit-37-voice-and-register.md",
+    "title": "Unit 37 — Voice and Register (Identity & Belonging"
+  },
+  "363b147ee88080ac9388cf736667e1d9": {
+    "from": "Unit 38 — Long-Form Stories (Media & Story, 1st at 363b147ee88080ac9388cf736667e1d9.md",
+    "to": "docs/programme/units/unit-38-long-form-stories.md",
+    "title": "Unit 38 — Long-Form Stories (Media & Story, 1st at"
+  },
+  "363b147ee880802cbebecd95a8bfe37f": {
+    "from": "Unit 39 — Mobility, Power, Place (Travel & Place,  363b147ee880802cbebecd95a8bfe37f.md",
+    "to": "docs/programme/units/unit-39-mobility-power-place.md",
+    "title": "Unit 39 — Mobility, Power, Place (Travel & Place, "
+  },
+  "363b147ee8808069b476f5848426f591": {
+    "from": "Unit 40 — Professional Voice (Work & Study, 1st at 363b147ee8808069b476f5848426f591.md",
+    "to": "docs/programme/units/unit-40-professional-voice.md",
+    "title": "Unit 40 — Professional Voice (Work & Study, 1st at"
+  },
+  "363b147ee88080a8a32fc8472190334f": {
+    "from": "Unit 41 — Public Arguments (Society & Ideas, 1st a 363b147ee88080a8a32fc8472190334f.md",
+    "to": "docs/programme/units/unit-41-public-arguments.md",
+    "title": "Unit 41 — Public Arguments (Society & Ideas, 1st a"
+  },
+  "363b147ee880807fae88fda9d731b1a4": {
+    "from": "Unit 42 — Texture of Everyday Life (Daily Life & R 363b147ee880807fae88fda9d731b1a4.md",
+    "to": "docs/programme/units/unit-42-texture-of-everyday-life.md",
+    "title": "Unit 42 — Texture of Everyday Life (Daily Life & R"
+  },
+  "363b147ee88080c099c6e5f2356176b7": {
+    "from": "Unit 43 — Stories That Travel (Media & Story, 2nd  363b147ee88080c099c6e5f2356176b7.md",
+    "to": "docs/programme/units/unit-43-stories-that-travel.md",
+    "title": "Unit 43 — Stories That Travel (Media & Story, 2nd "
+  },
+  "363b147ee88080feb422c4000cf920e5": {
+    "from": "Unit 44 — Work and Its Discontents (Work & Study,  363b147ee88080feb422c4000cf920e5.md",
+    "to": "docs/programme/units/unit-44-work-and-its-discontents.md",
+    "title": "Unit 44 — Work and Its Discontents (Work & Study, "
+  },
+  "363b147ee88080ee96f9fd0437d2a94a": {
+    "from": "Unit 45 — Identity in a Globalised World (Identity 363b147ee88080ee96f9fd0437d2a94a.md",
+    "to": "docs/programme/units/unit-45-identity-in-a-globalised-world.md",
+    "title": "Unit 45 — Identity in a Globalised World (Identity"
+  },
+  "363b147ee88080468d4ce6bb4bfbb98e": {
+    "from": "Unit 46 — The Politics of Place (Travel & Place, 2 363b147ee88080468d4ce6bb4bfbb98e.md",
+    "to": "docs/programme/units/unit-46-the-politics-of-place.md",
+    "title": "Unit 46 — The Politics of Place (Travel & Place, 2"
+  },
+  "363b147ee88080919868c929bd0bf545": {
+    "from": "Unit 47 — Public Discourse and Its Limits (Society 363b147ee88080919868c929bd0bf545.md",
+    "to": "docs/programme/units/unit-47-public-discourse-and-its-limits.md",
+    "title": "Unit 47 — Public Discourse and Its Limits (Society"
+  },
+  "363b147ee88080b8a2d8fb8373926934": {
+    "from": "Unit 48 — Synthesis (Society & Ideas, 2nd appearan 363b147ee88080b8a2d8fb8373926934.md",
+    "to": "docs/programme/units/unit-48-synthesis.md",
+    "title": "Unit 48 — Synthesis (Society & Ideas, 2nd appearan"
+  },
+  "3adb147ee880808696e5fc8891d9197d": {
+    "from": "Annotated Bibliography for ELT, SLA, and English-L 3adb147ee880808696e5fc8891d9197d.md",
+    "to": "docs/research/annotated-bibliography.md",
+    "title": "Annotated Bibliography for ELT, SLA, and English-L"
+  },
+  "3adb147ee8808039ab2cfb79a280e90d": {
+    "from": "sla-esl-research-reference 3adb147ee8808039ab2cfb79a280e90d.md",
+    "to": "docs/research/sla-reference.md",
+    "title": "sla-esl-research-reference"
+  },
+  "3adb147ee88080fa9769d0089476c6b4": {
+    "from": "SLA ESL Research, Thesis Framework & Lesson Framew 3adb147ee88080fa9769d0089476c6b4.md",
+    "to": "docs/research/thesis-framework.md",
+    "title": "SLA ESL Research, Thesis Framework & Lesson Framew"
+  }
+}

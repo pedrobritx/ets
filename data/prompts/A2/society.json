@@ -1,0 +1,34 @@
+{
+  "level": "A2",
+  "theme": "society",
+  "prompts": [
+    {
+      "phase": 1,
+      "prompt": "Pair share: 'What was in the news this week?' 30-second response — even partial."
+    },
+    {
+      "phase": 2,
+      "prompt": "Read 3 BBC Learning English headlines on simple news topics. Note past simple verbs."
+    },
+    {
+      "phase": 3,
+      "prompt": "Past simple for news + reporting structures ('A man WAS arrested,' 'The president SAID')."
+    },
+    {
+      "phase": 4,
+      "prompt": "Headline rewriting: take 5 simple headlines and rewrite as full past-tense sentences. Pair compare."
+    },
+    {
+      "phase": 5,
+      "prompt": "News-reporting pair task: each learner reports one local news event in 90 seconds, partner asks 3 questions."
+    },
+    {
+      "phase": 6,
+      "prompt": "Pair fact-check: partners verify one fact in each other's Phase 5 report. Note one improvement."
+    },
+    {
+      "phase": 7,
+      "prompt": "Listen to one 6 Minute English episode. Note 5 new vocabulary items. Bring next class."
+    }
+  ]
+}
